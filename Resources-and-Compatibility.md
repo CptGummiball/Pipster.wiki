@@ -6,7 +6,7 @@ can be connected to a matching pipe.
 
 ## Interfaces Pipster uses
 
-| Resource | Fabric | NeoForge 1.21.1 – 1.21.8 | NeoForge 26.x |
+| Resource | Fabric | NeoForge 1.21.1 – 1.21.8 | NeoForge 1.21.9 – 1.21.11 and 26.x |
 |---|---|---|---|
 | Items | Fabric Transfer API `ItemStorage` | `IItemHandler` capability | `ResourceHandler<ItemResource>` |
 | Fluids | Fabric Transfer API `FluidStorage` | `IFluidHandler` capability | `ResourceHandler<FluidResource>` |
