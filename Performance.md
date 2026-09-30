@@ -31,8 +31,11 @@ A Minecraft tick has a budget of 50 ms.
 
 **These numbers apply only to this machine and these scenes.** Other hardware, other mods,
 slow machines at the ends of pipes and very large bases change them. They are not a promise of
-20 TPS. The raw data and method are in the repository (`IMPLEMENTATION_STATUS.md`,
-`docs/evidence/bench/`).
+20 TPS.
+
+How it was measured: the scenes are built automatically on a fresh dedicated server. Pipster's
+own time is measured around its tick work; the whole server tick is measured from tick start to
+tick end. The first minute is discarded as warm-up. No other mods are installed.
 
 ## Tips for large bases
 
