@@ -57,6 +57,7 @@ See [Supported Versions](Supported-Versions).
 
 ### Can I use Pipster in my modpack?
 
-Yes. Anyone may use Pipster in a modpack, public or private, and ship the Pipster jar with it.
-The jar files must stay unmodified. The code is MIT licensed; the assets (textures, models, icons)
-are all rights reserved by the author, see `LICENSE-ASSETS`.
+Yes. Anyone may use Pipster in a modpack, public or private, free or paid, and ship the Pipster
+jar with it, as long as the jar files stay exactly as published. Pipster is not open source:
+modifying, decompiling or re-uploading it outside a modpack is not allowed. See the
+[license](https://github.com/CptGummiball/Pipster/blob/main/LICENSE).
