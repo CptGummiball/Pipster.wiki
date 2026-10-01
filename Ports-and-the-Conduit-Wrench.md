@@ -9,9 +9,12 @@ the port, not to a separate filter block.
 | Action | Effect |
 |---|---|
 | Right-click a port | open the port screen |
-| Sneak + right-click an arm | connect or disconnect exactly that arm (also splits networks) |
-| Sneak + right-click the pipe centre | dismantle the pipe |
+| Sneak + right-click an arm | disconnect exactly that arm (also splits networks) |
+| Sneak + right-click the centre on the side of a disconnected arm | connect it again; this works from either of the two pipes |
+| Sneak + right-click the pipe centre (anywhere else) | dismantle the pipe |
 | Sneak + right-click air | switch to the next of 3 copy profiles |
+
+The action bar confirms "Arm disconnected" or "Arm connected".
 
 You need build permission at that spot. The server checks distance and permission for every
 action.
@@ -37,6 +40,8 @@ A port must be set to **Extract** or **Both** to accept that push.
 * **RS: any**: ignore redstone
 * **RS: on**: work only with a redstone signal
 * **RS: off**: work only without a redstone signal
+* **Comp.** (only with CC: Tweaked installed): a computer switches the port on and off, redstone
+  is ignored. See [Resources and Compatibility](Resources-and-Compatibility#cc-tweaked).
 
 ### Priority
 
@@ -75,6 +80,9 @@ The port screen shows why a port is or is not moving anything, for example:
 | Deferred (server work limit) | the server-wide work limit for this tick is reached; it continues next tick |
 | Quarantined: faulty foreign handler | a block from another mod reported impossible numbers and is paused for a while |
 | Quantity rule unavailable for this machine | the block does not report its contents reliably, so the quantity rule is blocked |
+| Source only gives larger portions: use a higher pipe tier | the block (for example a cauldron) only hands out portions larger than this pipe moves per tick |
+| Protected by a claim | the block is in a claim that protects it against the owner of this pipe |
+| Switched off by a computer | redstone mode "Comp." and the computer has switched the port off |
 
 ## Copy and paste
 

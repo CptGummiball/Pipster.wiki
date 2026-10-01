@@ -26,7 +26,7 @@ With an Advanced or Precision card you can also:
   rule (e.g. `c:ingots`).
 * **Mod**: type a mod id and press Mod to match everything from that mod.
 * **Shift-click** a pattern slot: also compare the exact components (for example enchantments
-  or a custom name).
+  or a custom name). Hover over the rule to see which components it compares.
 * **Qty** (Precision card): cycle the quantity rule of the selected rule; the amount comes from
   the text field.
 

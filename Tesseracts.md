@@ -23,6 +23,9 @@ Right-click a tesseract to open the channel screen.
   * **Public**: everyone on the server
 * **Delete** removes a channel you own. Tesseracts bound to it go offline.
 * A player can own up to 128 channels.
+* **Teams:** with FTB Teams or Open Parties and Claims installed, players of one team or party
+  share their channels as if each of them owned them, also channels created before someone
+  joined. See [Resources and Compatibility](Resources-and-Compatibility#teams-ftb-teams-open-parties-and-claims-parties).
 
 If someone loses access to a channel (visibility changed, invitation removed), their tesseract
 stays bound but goes **offline** ("Access revoked: offline"). Nothing is deleted.
@@ -53,7 +56,9 @@ machine directly or to a Pipster pipe network.
 
 ## Server operators
 
-Operators (permission level 2) can manage channels:
+Operators (permission level 2) can see and edit all channels and use the command below. With a
+permission mod, these rights can also be given with the nodes `pipster.admin` (channels) and
+`pipster.command` (the command).
 
 ```
 /pipster channels list

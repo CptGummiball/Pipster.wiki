@@ -15,3 +15,4 @@
 * [Performance](Performance)
 * [For Mod Developers](For-Mod-Developers)
 * [FAQ](FAQ)
+* [License and Permissions](License-and-Permissions)

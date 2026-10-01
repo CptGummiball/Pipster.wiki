@@ -1,173 +1,145 @@
 # Recipes
 
-All recipes are normal datapack recipes and can be changed with a datapack. Generated from the
-recipe files of the mod; blank cells are empty grid slots.
+All recipes are normal datapack recipes and can be changed with a datapack. The pictures show the
+crafting table in the game.
 
 ## Materials
 
 ### Copper Sleeve ×8
 
-| | | |
-|---|---|---|
-| Copper Ingot |   | Copper Ingot |
-| Copper Ingot |   | Copper Ingot |
-| Copper Ingot |   | Copper Ingot |
+![Crafting recipe: Copper Sleeve ×8](images/recipes/copper_sleeve.png)
+
+Ingredients: Copper Ingot ×6
 
 ### Gasket ×4
 
-| | | |
-|---|---|---|
-|   | Dried Kelp |   |
-| Dried Kelp | Slime Ball | Dried Kelp |
-|   | Dried Kelp |   |
+![Crafting recipe: Gasket ×4](images/recipes/gasket.png)
+
+Ingredients: Dried Kelp ×4, Slime Ball
 
 ### Insulation ×4
 
-| | | |
-|---|---|---|
-| any Wool | any Wool | any Wool |
-|   | Dried Kelp |   |
-| any Wool | any Wool | any Wool |
+![Crafting recipe: Insulation ×4](images/recipes/insulation.png)
+
+Ingredients: any Wool ×6, Dried Kelp
 
 ### Conductor Core ×4
 
-| | | |
-|---|---|---|
-| Copper Ingot | Redstone | Copper Ingot |
-| Copper Ingot | Redstone | Copper Ingot |
-| Copper Ingot | Redstone | Copper Ingot |
+![Crafting recipe: Conductor Core ×4](images/recipes/conductor_core.png)
+
+Ingredients: Copper Ingot ×6, Redstone ×3
 
 ### Port Ring ×8
 
-| | | |
-|---|---|---|
-|   | Iron Ingot |   |
-| Iron Ingot |   | Iron Ingot |
-|   | Iron Ingot |   |
+![Crafting recipe: Port Ring ×8](images/recipes/port_ring.png)
+
+Ingredients: Iron Ingot ×4
 
 ### Reinforcement Kit ×4
 
-| | | |
-|---|---|---|
-| Iron Ingot | Iron Ingot | Iron Ingot |
-| Gasket | Gasket | Gasket |
-| Iron Ingot | Iron Ingot | Iron Ingot |
+![Crafting recipe: Reinforcement Kit ×4](images/recipes/reinforcement.png)
+
+Ingredients: Iron Ingot ×6, Gasket ×3
 
 ### Precision Core ×4
 
-| | | |
-|---|---|---|
-| Gold Ingot | Quartz | Gold Ingot |
-| Redstone | Comparator | Redstone |
-| Gold Ingot | Quartz | Gold Ingot |
+![Crafting recipe: Precision Core ×4](images/recipes/precision_core.png)
+
+Ingredients: Gold Ingot ×4, Quartz ×2, Redstone ×2, Comparator
 
 ### Resonance Core ×4
 
-| | | |
-|---|---|---|
-| Amethyst Shard | Ender Pearl | Amethyst Shard |
-| Quartz | Precision Core | Quartz |
-| Amethyst Shard | Ender Pearl | Amethyst Shard |
+![Crafting recipe: Resonance Core ×4](images/recipes/resonance_core.png)
+
+Ingredients: Amethyst Shard ×4, Ender Pearl ×2, Quartz ×2, Precision Core
 
 ### Quantum Core ×4
 
-| | | |
-|---|---|---|
-| Diamond | Netherite Scrap | Diamond |
-| Ender Eye | Resonance Core | Ender Eye |
-| Diamond | Netherite Scrap | Diamond |
+![Crafting recipe: Quantum Core ×4](images/recipes/quantum_core.png)
+
+Ingredients: Diamond ×4, Netherite Scrap ×2, Ender Eye ×2, Resonance Core
 
 ## Tools and cards
 
 ### Conduit Wrench ×1
 
-| | | |
-|---|---|---|
-| Iron Ingot |   | Iron Ingot |
-|   | Redstone |   |
-|   | Stick |   |
+![Crafting recipe: Conduit Wrench ×1](images/recipes/conduit_wrench.png)
+
+Ingredients: Iron Ingot ×2, Redstone, Stick
 
 ### Basic Filter Card ×1
 
-| | | |
-|---|---|---|
-| Iron Nugget | Paper | Iron Nugget |
-|   | Redstone |   |
-| Iron Nugget | Paper | Iron Nugget |
+![Crafting recipe: Basic Filter Card ×1](images/recipes/basic_filter_card.png)
+
+Ingredients: Iron Nugget ×4, Paper ×2, Redstone
 
 ### Advanced Filter Card ×1
 
-| | | |
-|---|---|---|
-| Gold Nugget | Quartz | Gold Nugget |
-|   | Basic Filter Card |   |
-| Gold Nugget | Comparator | Gold Nugget |
+![Crafting recipe: Advanced Filter Card ×1](images/recipes/advanced_filter_card.png)
+
+Ingredients: Gold Nugget ×4, Quartz, Basic Filter Card, Comparator
 
 ### Precision Filter Card ×1
 
-| | | |
-|---|---|---|
-| Diamond | Amethyst Shard | Diamond |
-| Quartz | Advanced Filter Card | Quartz |
-| Diamond | Comparator | Diamond |
+![Crafting recipe: Precision Filter Card ×1](images/recipes/precision_filter_card.png)
+
+Ingredients: Diamond ×4, Amethyst Shard, Quartz ×2, Advanced Filter Card, Comparator
 
 ### Rule Card ×1
 
-| | | |
-|---|---|---|
-| Port Ring | Paper | Port Ring |
-| Redstone | Comparator | Redstone |
-| Port Ring | Paper | Port Ring |
+![Crafting recipe: Rule Card ×1](images/recipes/rule_card.png)
+
+Ingredients: Port Ring ×4, Paper ×2, Redstone ×2, Comparator
 
 ## Tier 1 pipes
 
 ### Copper Item Pipe ×8
 
-| | | |
-|---|---|---|
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
-| Glass | Chest | Glass |
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
+![Crafting recipe: Copper Item Pipe ×8](images/recipes/item_pipe_t1.png)
+
+Ingredients: Copper Sleeve ×6, Glass ×2, Chest
 
 ### Copper Fluid Pipe ×8
 
-| | | |
-|---|---|---|
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
-| Glass | Gasket | Glass |
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
+![Crafting recipe: Copper Fluid Pipe ×8](images/recipes/fluid_pipe_t1.png)
+
+Ingredients: Copper Sleeve ×6, Glass ×2, Gasket
 
 ### Copper Gas Pipe ×8
 
-| | | |
-|---|---|---|
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
-| Gasket | Iron Ingot | Gasket |
-| Copper Sleeve | Copper Sleeve | Copper Sleeve |
+![Crafting recipe: Copper Gas Pipe ×8](images/recipes/gas_pipe_t1.png)
+
+Ingredients: Copper Sleeve ×6, Gasket ×2, Iron Ingot
 
 ### Copper Energy Cable ×8
 
-| | | |
-|---|---|---|
-| Insulation | Insulation | Insulation |
-| Conductor Core | Conductor Core | Conductor Core |
-| Insulation | Insulation | Insulation |
+![Crafting recipe: Copper Energy Cable ×8](images/recipes/energy_cable_t1.png)
+
+Ingredients: Insulation ×6, Conductor Core ×3
 
 ## Upgrade bolts
 
 ### Reinforcement Upgrade Bolt ×8
 
+![Crafting recipe: Reinforcement Upgrade Bolt ×8](images/recipes/reinforcement_bolt.png)
+
 Shapeless: Reinforcement Kit
 
 ### Precision Upgrade Bolt ×8
+
+![Crafting recipe: Precision Upgrade Bolt ×8](images/recipes/precision_bolt.png)
 
 Shapeless: Precision Core
 
 ### Resonance Upgrade Bolt ×8
 
+![Crafting recipe: Resonance Upgrade Bolt ×8](images/recipes/resonance_bolt.png)
+
 Shapeless: Resonance Core
 
 ### Quantum Upgrade Bolt ×8
+
+![Crafting recipe: Quantum Upgrade Bolt ×8](images/recipes/quantum_bolt.png)
 
 Shapeless: Quantum Core
 
@@ -175,48 +147,55 @@ Shapeless: Quantum Core
 
 ### Resonant Tesseract ×1
 
-| | | |
-|---|---|---|
-| Ender Eye | Resonance Core | Ender Eye |
-| Resonance Core | Ender Chest | Resonance Core |
-| Ender Eye | Resonance Core | Ender Eye |
+![Crafting recipe: Resonant Tesseract ×1](images/recipes/resonant_tesseract.png)
+
+Ingredients: Ender Eye ×4, Resonance Core ×4, Ender Chest
 
 ### Quantum Tesseract ×1
 
-| | | |
-|---|---|---|
-| Diamond | Netherite Ingot | Diamond |
-| Quantum Core | Resonant Tesseract | Quantum Core |
-| Diamond | Netherite Ingot | Diamond |
+![Crafting recipe: Quantum Tesseract ×1](images/recipes/quantum_tesseract.png)
+
+Ingredients: Diamond ×4, Netherite Ingot ×2, Quantum Core ×2, Resonant Tesseract
 
 ## Tier upgrades by crafting
 
-8 pipes of one tier around the core of the next tier give 8 pipes of the next tier:
+8 pipes of one tier around the core of the next tier give 8 pipes of the next tier.
 
-| | | |
-|---|---|---|
-| pipe | pipe | pipe |
-| pipe | core | pipe |
-| pipe | pipe | pipe |
+### Reinforced (T1 → T2)
 
-| Result | Pipes | Core |
-|---|---|---|
-| Reinforced Energy Cable ×8 | Copper Energy Cable | Reinforcement Kit |
-| Precision Energy Cable ×8 | Reinforced Energy Cable | Precision Core |
-| Resonant Energy Cable ×8 | Precision Energy Cable | Resonance Core |
-| Quantum Energy Cable ×8 | Resonant Energy Cable | Quantum Core |
-| Reinforced Fluid Pipe ×8 | Copper Fluid Pipe | Reinforcement Kit |
-| Precision Fluid Pipe ×8 | Reinforced Fluid Pipe | Precision Core |
-| Resonant Fluid Pipe ×8 | Precision Fluid Pipe | Resonance Core |
-| Quantum Fluid Pipe ×8 | Resonant Fluid Pipe | Quantum Core |
-| Reinforced Gas Pipe ×8 | Copper Gas Pipe | Reinforcement Kit |
-| Precision Gas Pipe ×8 | Reinforced Gas Pipe | Precision Core |
-| Resonant Gas Pipe ×8 | Precision Gas Pipe | Resonance Core |
-| Quantum Gas Pipe ×8 | Resonant Gas Pipe | Quantum Core |
-| Reinforced Item Pipe ×8 | Copper Item Pipe | Reinforcement Kit |
-| Precision Item Pipe ×8 | Reinforced Item Pipe | Precision Core |
-| Resonant Item Pipe ×8 | Precision Item Pipe | Resonance Core |
-| Quantum Item Pipe ×8 | Resonant Item Pipe | Quantum Core |
+<img src="images/recipes/energy_cable_t2_upgrade.png" width="240" alt="Crafting recipe: Reinforced Energy Cable ×8"> <img src="images/recipes/fluid_pipe_t2_upgrade.png" width="240" alt="Crafting recipe: Reinforced Fluid Pipe ×8"> <img src="images/recipes/gas_pipe_t2_upgrade.png" width="240" alt="Crafting recipe: Reinforced Gas Pipe ×8"> <img src="images/recipes/item_pipe_t2_upgrade.png" width="240" alt="Crafting recipe: Reinforced Item Pipe ×8">
+
+* Reinforced Energy Cable ×8: Copper Energy Cable ×8, Reinforcement Kit
+* Reinforced Fluid Pipe ×8: Copper Fluid Pipe ×8, Reinforcement Kit
+* Reinforced Gas Pipe ×8: Copper Gas Pipe ×8, Reinforcement Kit
+* Reinforced Item Pipe ×8: Copper Item Pipe ×8, Reinforcement Kit
+
+### Precision (T2 → T3)
+
+<img src="images/recipes/energy_cable_t3_upgrade.png" width="240" alt="Crafting recipe: Precision Energy Cable ×8"> <img src="images/recipes/fluid_pipe_t3_upgrade.png" width="240" alt="Crafting recipe: Precision Fluid Pipe ×8"> <img src="images/recipes/gas_pipe_t3_upgrade.png" width="240" alt="Crafting recipe: Precision Gas Pipe ×8"> <img src="images/recipes/item_pipe_t3_upgrade.png" width="240" alt="Crafting recipe: Precision Item Pipe ×8">
+
+* Precision Energy Cable ×8: Reinforced Energy Cable ×8, Precision Core
+* Precision Fluid Pipe ×8: Reinforced Fluid Pipe ×8, Precision Core
+* Precision Gas Pipe ×8: Reinforced Gas Pipe ×8, Precision Core
+* Precision Item Pipe ×8: Reinforced Item Pipe ×8, Precision Core
+
+### Resonant (T3 → T4)
+
+<img src="images/recipes/energy_cable_t4_upgrade.png" width="240" alt="Crafting recipe: Resonant Energy Cable ×8"> <img src="images/recipes/fluid_pipe_t4_upgrade.png" width="240" alt="Crafting recipe: Resonant Fluid Pipe ×8"> <img src="images/recipes/gas_pipe_t4_upgrade.png" width="240" alt="Crafting recipe: Resonant Gas Pipe ×8"> <img src="images/recipes/item_pipe_t4_upgrade.png" width="240" alt="Crafting recipe: Resonant Item Pipe ×8">
+
+* Resonant Energy Cable ×8: Precision Energy Cable ×8, Resonance Core
+* Resonant Fluid Pipe ×8: Precision Fluid Pipe ×8, Resonance Core
+* Resonant Gas Pipe ×8: Precision Gas Pipe ×8, Resonance Core
+* Resonant Item Pipe ×8: Precision Item Pipe ×8, Resonance Core
+
+### Quantum (T4 → T5)
+
+<img src="images/recipes/energy_cable_t5_upgrade.png" width="240" alt="Crafting recipe: Quantum Energy Cable ×8"> <img src="images/recipes/fluid_pipe_t5_upgrade.png" width="240" alt="Crafting recipe: Quantum Fluid Pipe ×8"> <img src="images/recipes/gas_pipe_t5_upgrade.png" width="240" alt="Crafting recipe: Quantum Gas Pipe ×8"> <img src="images/recipes/item_pipe_t5_upgrade.png" width="240" alt="Crafting recipe: Quantum Item Pipe ×8">
+
+* Quantum Energy Cable ×8: Resonant Energy Cable ×8, Quantum Core
+* Quantum Fluid Pipe ×8: Resonant Fluid Pipe ×8, Quantum Core
+* Quantum Gas Pipe ×8: Resonant Gas Pipe ×8, Quantum Core
+* Quantum Item Pipe ×8: Resonant Item Pipe ×8, Quantum Core
 
 These recipes only accept **empty** pipes: pipes that still carry buffered resources or block data
 do not fit, so crafting never deletes resources. To upgrade a pipe that is already placed, use an

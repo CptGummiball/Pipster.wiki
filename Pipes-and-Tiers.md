@@ -22,7 +22,7 @@ different kinds never connect. The pipe is not a tank you can fill from outside.
 | T4 Resonant | 128 | 6,400 | 6,400 | 512,000 | 256 |
 | T5 Quantum | 512 | 25,600 | 25,600 | 4,096,000 | 1,024 |
 
-These are balance values that can still change before 1.0.
+These are balance values, not measurements.
 
 ### How throughput works
 
@@ -33,6 +33,9 @@ These are balance values that can still change before 1.0.
   add up throughput, but a single port never goes above its own budget.
 * Items can save up unused port throughput for up to 4 ticks to move in batches ("Item batch").
   Normal stack sizes still apply, and batches never exceed the current segment budget.
+* Some blocks only give out whole portions, for example a cauldron (a third of a bucket per
+  level). If a portion is larger than the pipe moves per tick, nothing moves and the port says
+  "Source only gives larger portions". For cauldrons use Precision fluid pipes or better.
 * Gas values are in the unit the gas declares (see
   [Resources and Compatibility](Resources-and-Compatibility)); they are not converted.
 
@@ -62,6 +65,7 @@ fit into these recipes, so crafting never deletes resources.
 
 ## Breaking pipes
 
-* Break a pipe normally, or sneak + right-click its centre with the Conduit Wrench.
+* Break a pipe normally, or sneak + right-click its centre with the Conduit Wrench (see
+  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench)).
 * Filter and rule cards in its ports drop as items.
 * Buffered resources stay inside the dropped pipe item and come out again when you place it.

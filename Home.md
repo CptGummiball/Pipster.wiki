@@ -3,7 +3,9 @@
 Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, with five tiers,
 filters right at the port and channel-based tesseracts. It runs on **Fabric** and **NeoForge**.
 
-> Pipster is in **pre-release**. Balance values and save data can still change before 1.0.
+> Current version: **1.0.0** for Minecraft 1.21.1 to 26.3. Optional support for Jade, CC: Tweaked,
+> claim and team mods and permission mods is built in, see
+> [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
 ## Start here
 
@@ -16,12 +18,13 @@ filters right at the port and channel-based tesseracts. It runs on **Fabric** an
 
 ## Reference
 
-* [Resources and Compatibility](Resources-and-Compatibility): which interfaces Pipster uses, gas domains, Mekanism
-* [Supported Versions](Supported-Versions): which Minecraft/loader combinations are tested
+* [Resources and Compatibility](Resources-and-Compatibility): interfaces, gas, Mekanism, Jade, CC: Tweaked, claims, teams, permissions
+* [Supported Versions](Supported-Versions): which file for which Minecraft version, tested versions, integrations
 * [Configuration](Configuration): server settings
 * [Performance](Performance): how Pipster keeps servers fast, and measured numbers
-* [For Mod Developers](For-Mod-Developers): gas API and endpoint providers
+* [For Mod Developers](For-Mod-Developers): gas API, endpoint providers, CC: Tweaked methods
 * [FAQ](FAQ)
+* [License and Permissions](License-and-Permissions): what you may do with Pipster, modpacks, permission requests
 
 ## The short version
 

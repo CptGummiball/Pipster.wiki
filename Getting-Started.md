@@ -49,8 +49,9 @@ The screen always describes directions as seen from the network:
 ## Things that are good to know
 
 * Throughput is limited **per pipe segment**. One slow segment limits the whole path.
-* Pipes can hold a small buffer of resources on the way. If you break a pipe with content in it,
-  the dropped pipe item keeps the content (tooltip: "Contains buffered resources"). Place it
-  again to release it. Such pipes cannot be used in upgrade recipes, so nothing is lost by
-  crafting.
+* Pipes only take out of a block what the other end accepts. A port can still hold a small buffer:
+  when a machine pushes into it on its own (a hopper, a machine with auto-output) and the targets
+  are full. If you break a pipe with content in it, the dropped pipe item keeps the content
+  (tooltip: "Contains buffered resources"). Place it again to release it. Such pipes cannot be
+  used in upgrade recipes, so nothing is lost by crafting.
 * Pipes only work in loaded chunks. Pipster never loads chunks on its own.

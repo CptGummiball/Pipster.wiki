@@ -9,6 +9,10 @@ The Pipster API is only needed for:
 * **gas** (`pipster:gas`), because neither loader has a gas interface, and
 * **endpoint providers**, to offer gas handlers for blocks you cannot change.
 
+Pipster also offers a **CC: Tweaked** peripheral (Lua methods for pipes and tesseracts) and the
+item tag `c:tools/wrench`; both need no code on your side. The Lua methods are listed in the API
+reference.
+
 The complete reference, with code examples, contracts and Maven coordinates, is in the
 repository: **[API for mod developers](https://github.com/CptGummiball/Pipster/blob/main/api/README.md)**.
 
