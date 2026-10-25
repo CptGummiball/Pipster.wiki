@@ -157,6 +157,26 @@ Ingredients: Ender Eye ×4, Resonance Core ×4, Ender Chest
 
 Ingredients: Diamond ×4, Netherite Ingot ×2, Quantum Core ×2, Resonant Tesseract
 
+## Overcharge (1.1.0)
+
+### Pulse Coil ×1
+
+![Crafting recipe: Pulse Coil ×1](images/recipes/pulse_coil.png)
+
+Ingredients: Conductor Core ×4, Redstone Block ×4, Quantum Core
+
+### Capacitor Bank ×1
+
+![Crafting recipe: Capacitor Bank ×1](images/recipes/capacitor_bank.png)
+
+Ingredients: Gold Ingot ×4, Redstone Block ×2, Resonance Core ×2, Copper Block
+
+### Energy Pulse Amplifier ×1
+
+![Crafting recipe: Energy Pulse Amplifier ×1](images/recipes/pulse_amplifier.png)
+
+Ingredients: Netherite Ingot ×4, Quantum Core, Pulse Coil ×2, Nether Star, Capacitor Bank
+
 ## Tier upgrades by crafting
 
 8 pipes of one tier around the core of the next tier give 8 pipes of the next tier.

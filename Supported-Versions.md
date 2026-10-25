@@ -1,6 +1,6 @@
 # Supported Versions
 
-Pipster 1.0.0 supports **Minecraft 1.21.1 to 26.3** on **Fabric** and **NeoForge**. Some files
+Pipster 1.1.0 supports **Minecraft 1.21.1 to 26.3** on **Fabric** and **NeoForge**. Some files
 cover several Minecraft versions. Such a file is offered only where it was started and tested
 **unchanged on every version it lists**. There is no file that claims an open range.
 
@@ -8,17 +8,17 @@ cover several Minecraft versions. Such a file is offered only where it was start
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21.1 | `pipster-1.0.0+mc1.21.1-fabric.jar` | `pipster-1.0.0+mc1.21.1-neoforge.jar` |
-| 1.21.2, 1.21.3, 1.21.4 | `pipster-1.0.0+mc1.21.2-1.21.4-fabric.jar` | `pipster-1.0.0+mc1.21.2-1.21.4-neoforge.jar` |
-| 1.21.5 | `pipster-1.0.0+mc1.21.5-fabric.jar` | `pipster-1.0.0+mc1.21.5-neoforge.jar` |
-| 1.21.6, 1.21.7, 1.21.8 | `pipster-1.0.0+mc1.21.6-1.21.8-fabric.jar` | `pipster-1.0.0+mc1.21.6-1.21.8-neoforge.jar` |
-| 1.21.9 | `pipster-1.0.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.0.0+mc1.21.9-neoforge.jar` |
-| 1.21.10 | `pipster-1.0.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.0.0+mc1.21.10-neoforge.jar` |
-| 1.21.11 | `pipster-1.0.0+mc1.21.11-fabric.jar` | `pipster-1.0.0+mc1.21.11-neoforge.jar` |
-| 26.1, 26.1.1 | `pipster-1.0.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.0.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.2 | `pipster-1.0.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.0.0+mc26.1.2-neoforge.jar` |
-| 26.2 | `pipster-1.0.0+mc26.2-fabric.jar` | `pipster-1.0.0+mc26.2-neoforge.jar` |
-| 26.3 | `pipster-1.0.0+mc26.3-fabric.jar` | `pipster-1.0.0+mc26.3-neoforge.jar` |
+| 1.21.1 | `pipster-1.1.0+mc1.21.1-fabric.jar` | `pipster-1.1.0+mc1.21.1-neoforge.jar` |
+| 1.21.2, 1.21.3, 1.21.4 | `pipster-1.1.0+mc1.21.2-1.21.4-fabric.jar` | `pipster-1.1.0+mc1.21.2-1.21.4-neoforge.jar` |
+| 1.21.5 | `pipster-1.1.0+mc1.21.5-fabric.jar` | `pipster-1.1.0+mc1.21.5-neoforge.jar` |
+| 1.21.6, 1.21.7, 1.21.8 | `pipster-1.1.0+mc1.21.6-1.21.8-fabric.jar` | `pipster-1.1.0+mc1.21.6-1.21.8-neoforge.jar` |
+| 1.21.9 | `pipster-1.1.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.1.0+mc1.21.9-neoforge.jar` |
+| 1.21.10 | `pipster-1.1.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.1.0+mc1.21.10-neoforge.jar` |
+| 1.21.11 | `pipster-1.1.0+mc1.21.11-fabric.jar` | `pipster-1.1.0+mc1.21.11-neoforge.jar` |
+| 26.1, 26.1.1 | `pipster-1.1.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.1.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.2 | `pipster-1.1.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.1.0+mc26.1.2-neoforge.jar` |
+| 26.2 | `pipster-1.1.0+mc26.2-fabric.jar` | `pipster-1.1.0+mc26.2-neoforge.jar` |
+| 26.3 | `pipster-1.1.0+mc26.3-fabric.jar` | `pipster-1.1.0+mc26.3-neoforge.jar` |
 
 ## What "tested" means
 
@@ -54,12 +54,15 @@ For every Minecraft version above, the exact file from the table was:
 | 1.21.11 | 0.19.5 | 0.141.6+1.21.11 | 4.2.0 | 21.11.45 |
 | 26.1 | 0.19.5 | 0.145.1+26.1 | 5.0.0 | 26.1.0.19-beta |
 | 26.1.1 | 0.19.5 | 0.145.4+26.1.1 | 5.0.0 | 26.1.1.15-beta |
-| 26.1.2 | 0.19.5 | 0.155.3+26.1.2 | 5.0.0 | 26.1.2.112 |
-| 26.2 | 0.19.5 | 0.161.0+26.2 | 5.0.0 | 26.2.0.88 |
-| 26.3 | 0.19.5 | 0.161.0+26.3 | 5.0.0 | 26.3.0.37-beta |
+| 26.1.2 | 0.19.5 | 0.155.3+26.1.2 | 5.0.0 | 26.1.2.122 ¹ |
+| 26.2 | 0.19.5 | 0.161.0+26.2 | 5.0.0 | 26.2.0.93 ¹ |
+| 26.3 | 0.19.5 | 0.161.0+26.3 | 5.0.0 | 26.3.0.97 ¹ |
 
 NeoForge versions ending in `-beta` mean that NeoForge had no stable build for that Minecraft
-version on the test date (2026-10-01). The Pipster file was tested with that beta.
+version on the test date. The Pipster file was tested with that beta.
+
+¹ Raised in 1.1.0 (1.0.0: 26.1.2.112, 26.2.0.88, 26.3.0.37-beta), because current partner mods need these
+builds. The Pipster file needs **at least** the NeoForge version in this table.
 
 On Fabric, Team Reborn Energy is included in the Pipster file, so you do not need to install it
 separately. Fabric API is required. Pipster needs the same Java version as your Minecraft version
@@ -92,7 +95,16 @@ servers on its own; only singleplayer could be tested there.
 What each integration does is described in
 [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
+## Partner mods tested with real jars
+
+Since 1.1.0 the automated tests also run together with Storage Drawers, Energized Power, Sophisticated Storage,
+Oritech, Powah!, Mekanism, Create, Applied Energistics 2 and Immersive Machinery wherever those exist; see
+[Resources and Compatibility](Resources-and-Compatibility#tested) for the versions and blocks.
+
 ## Moving worlds between versions
+
+* **Updating Pipster from 1.0.0 to 1.1.0** keeps everything; no conversion is needed. This was tested with a world
+  written by 1.0.0 on 1.21.1 and 26.3 (both loaders).
 
 * Updating Minecraft (and using the matching Pipster file) keeps pipes, settings, buffers and
   channels. The save format is the same in all versions.

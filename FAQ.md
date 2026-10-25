@@ -9,8 +9,9 @@ blocks", ...).
 
 ### My generator on Fabric does not fill the cable.
 
-Fabric energy is pushed by the generator. Set the cable's port at the generator to **Extract**
-or **Both**, then the push is accepted.
+Set the cable's port at the generator to **Extract** or **Both**. Since 1.1.0 such a port also pulls energy
+actively (config `fabricEnergyPull`), so even generators that push to the wrong side or not at all work. New ports
+next to a block that only gives start in Extract on their own.
 
 ### Why is my Quantum line so slow?
 
@@ -68,7 +69,14 @@ redstone button to "Comp.". See [Resources and Compatibility](Resources-and-Comp
 
 ### Do Mekanism gases work in gas pipes?
 
-Not yet. See [Resources and Compatibility](Resources-and-Compatibility).
+Yes, since 1.1.0 on NeoForge 1.21.1 with Mekanism 10.7 (the only version with a Mekanism release). See
+[Resources and Compatibility](Resources-and-Compatibility#mekanism).
+
+### My machine pushes items out, but the pipe next to it shows no port
+
+The machine has no storage of its own on that side (AE2 Export Bus, Create funnel, Oritech pipes). Right-click the
+pipe side with the Conduit Wrench and set it to **Accept**, see
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#accept-port-new-in-110).
 
 ### Does Pipster work with mod X?
 

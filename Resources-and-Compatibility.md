@@ -11,7 +11,7 @@ can be connected to a matching pipe.
 | Items | Fabric Transfer API | NeoForge item capability |
 | Fluids | Fabric Transfer API | NeoForge fluid capability |
 | Energy | Team Reborn Energy (included in Pipster) | NeoForge energy capability |
-| Gas | Pipster gas API | Pipster gas API |
+| Gas | Pipster gas API | Pipster gas API; Mekanism chemicals (1.21.1, since 1.1.0) |
 
 Most technology mods offer these interfaces. Mod developers find the exact interface names per
 version on the [API page](For-Mod-Developers).
@@ -40,9 +40,17 @@ them.
 
 ### Mekanism
 
-**Mekanism chemicals are not supported yet** (planned for a later version, NeoForge 1.21.1).
-There is no adapter for Mekanism's chemical system, so Mekanism gases do not travel through
-Pipster gas pipes. Mekanism items, fluids and energy use the normal interfaces above.
+Since 1.1.0, **Mekanism chemicals travel through gas pipes** on NeoForge 1.21.1 with Mekanism 10.7 (the only
+Minecraft version with a Mekanism release). Hydrogen, oxygen, steam, sodium, coolants, fuels and nuclear waste
+move between Mekanism blocks like any other gas, with the usual budgets and filters. A gas network carries one domain
+at a time, so Mekanism chemicals and Pipster gases do not mix in one network, and Pipster never converts between
+chemicals and fluids.
+
+* **Radioactive chemicals** (for example polonium, spent nuclear waste): when a gas pipe is broken, they are released
+  the way Mekanism releases them from its own blocks (radiation), and **never** travel in the dropped item. Other
+  buffered chemicals stay in the item as usual.
+* Without Mekanism, buffered chemicals stay in the pipe as locked entries and are kept unchanged.
+* Mekanism items, fluids and energy use the normal interfaces above (2.5 J = 1 FE in Mekanism's own conversion).
 
 ## Built-in integrations
 
@@ -119,9 +127,13 @@ wrench. Pipster's own actions still need the Conduit Wrench.
 
 ## What can go wrong with other mods
 
-* **Fabric energy is push-based.** Generators push energy into cables. Pipster never pulls
-  energy out of a Fabric energy storage. Set the generator's port to Extract or Both so the push
-  is accepted.
+* **Fabric energy.** Since 1.1.0, Extract and Both ports actively pull energy, like on NeoForge (config
+  `fabricEnergyPull`). Generators that push to the wrong side or not at all (several Oritech generators, for
+  example) work this way. An Extract port next to a battery drains it, as it always did on NeoForge.
+* **Blocks that push but have no storage** (AE2 Export Bus, Create funnels, Oritech item and fluid pipes): set the
+  pipe side to **Accept**, see [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#accept-port-new-in-110).
+* **Partner blocks that do not undo a cancelled transfer** are detected and quarantined until the port is
+  reconfigured, so they cannot duplicate or lose anything through Pipster.
 * **Quarantine.** If a block reports impossible numbers (for example, it claims to accept more
   than it was offered or hands out a different item than requested), Pipster pauses that
   connection for a while (default one minute) and shows "Quarantined: faulty foreign handler".
@@ -140,10 +152,35 @@ wrench. Pipster's own actions still need the Conduit Wrench.
   portions: use a higher pipe tier". Use Precision pipes or better. Tanks of other mods work with
   every tier.
 
+### Notes for specific mods
+
+* **Create:** Create fluid pipes push into Pipster (Extract port), but Pipster cannot push into a Create pipe; put a
+  Create tank in between. The Mechanical Arm can target item pipe sides (NeoForge 1.21.1).
+* **Oritech:** Oritech item and fluid pipes are their own network; connect them to Pipster with an accept port.
+* **AE2:** Pattern Provider blocking mode does not see through Pipster pipes. Extract ports at drives pull cells out
+  (Pipster shows a warning).
+* **Sophisticated Storage:** fluid and energy upgrades only work with Sophisticated Storage versions that offer them.
+  The unofficial Fabric port can lose items in a controller network when it is almost full (a problem of that port).
+* **Solar panels** of Energized Power and Powah! only give energy downwards.
+* **Powah!:** reactor parts are in `#pipster:energy_no_insert`, so ports never push energy back into the reactor.
+* **Immersive Machinery:** has only vehicles, no blocks with storage; use a hopper or chest as a bridge.
+
 ## Tested
 
-Automated tests use vanilla blocks (chests, cauldrons) and Pipster's own test blocks for energy
-and gas, and they run again with each supported integration mod installed. Before the release the
-mod was also played with Energized Power, Storage Drawers, Sophisticated Storage, Oritech, Create
-and Immersive Engineering. If you find a mod that does not work with Pipster, please report it
-on the issue tracker.
+Automated tests use vanilla blocks (chests, cauldrons) and Pipster's own test blocks for energy and gas, and they
+run again with each supported integration mod installed. Since 1.1.0 they also run with real partner mods and send
+items, fluids and energy **through their blocks and back**, checking that nothing is lost or created:
+
+| Mod | Where (runs) | Blocks in the round trips |
+|---|---|---|
+| Storage Drawers | 1.21.1, 1.21.4, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3 – both loaders | drawers, compacting drawers |
+| Sophisticated Storage | NeoForge on the same versions; Fabric 1.21.1 (unofficial port) | barrel |
+| Energized Power | as Storage Drawers | battery box, fluid tank |
+| Oritech | 1.21.1 both loaders; NeoForge 26.1.2 (beta) | energy storage, tank |
+| Powah! | NeoForge 1.21.1, 26.1.2 (alpha) | energy cell |
+| Mekanism | NeoForge 1.21.1 | energy cube, fluid tank, chemical tanks |
+| Create | NeoForge 1.21.1 | fluid tank, Mechanical Arm |
+| AE2 (+ Applied Mekanistics), Immersive Machinery | see [Supported Versions](Supported-Versions) | start and run together |
+
+The mod was also played by hand with these mods. That is not a promise that every block of every mod works; if you
+find one that does not, please report it on the issue tracker.

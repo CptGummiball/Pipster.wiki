@@ -21,6 +21,26 @@ promises. Measure before and after you change them.
 | `portRefreshesPerTick` | 256 | 1 – 65,536 | How many ports may re-check their neighbour block per tick after changes. |
 | `quarantineTicks` | 1200 | 20 – 72,000 | How long a misbehaving foreign block is paused (1200 ticks = 1 minute). |
 | `acceptForeignPush` | true | true/false | Whether Extract/Both ports accept items, fluids and gas that other blocks push in (e.g. machines with auto-output). Energy pushes are always accepted. |
+| `fabricEnergyPull` | true | true/false | Fabric only (1.1.0): Extract/Both energy ports actively pull energy. `false` = only accept pushes, as in 1.0.0. |
+| `lateHandlerRecheckTicks` | 100 | 0 – 72,000 | Fabric: how often a pipe side without a port next to a block re-checks whether the block now offers storage (0 = never). NeoForge is told by the loader. |
+| `handlerRefreshTicks` | 200 | 0 – 72,000 | NeoForge: ports look up their neighbour's handler again after this many ticks, for blocks that never report changes (0 = never). |
+
+### Pulse amplifier
+
+See [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier). 1 E = 1 FE = 1 Team Reborn Energy unit. Invalid
+combinations fall back to the defaults with a warning in the log.
+
+| Key | Default | Range | What it does |
+|---|---:|---|---|
+| `amplifierBaseCapacity` | 1000000 | 1 – 2^40 | store of the amplifier alone (E) |
+| `amplifierCapacityPerBank` | 1000000 | 0 – 2^40 | store added by each counted Capacitor Bank |
+| `amplifierMaxBanks` | 8 | 0 – 64 | banks that count at most |
+| `amplifierEfficiencyPercent` | 90 | 1 – 100 | share of the input that reaches the store |
+| `amplifierMaxInput` | 16000 | 1 – 2^40 | input per tick (E/t) |
+| `amplifierBasePulse` | 32000 | 1 – 2^40 | pulse limit without banks (E/t) |
+| `amplifierPulsePerBank` | 4000 | 0 – 2^40 | pulse limit added by each counted bank (E/t) |
+
+Keys that are missing in an older file are added with their defaults on the next start.
 
 When a work limit is reached, ports show "Deferred (server work limit)" and continue the next
 tick. Nothing is lost.
@@ -29,6 +49,10 @@ tick. Nothing is lost.
 
 * Fluid tag `#pipster:gaseous`: fluids in this tag travel in gas pipes, see
   [Resources and Compatibility](Resources-and-Compatibility).
+* Block tag `#pipster:energy_no_insert` (1.1.0): ports never push energy into these blocks. Default content: the
+  reactor parts of Powah! (they would send the energy back into the reactor).
+* Block tag `#pipster:extract_warning` (1.1.0): Extract ports at these blocks show a warning that they may pull
+  storage media out. Default content: AE2 ME Drive, ME Chest, IO Port, Mekanism QIO Drive Array.
 * All recipes can be replaced with a datapack. Upgrade recipes use the recipe type
   `pipster:empty_contents_shaped`, which works like a normal shaped recipe but refuses pipes that
   still carry content.

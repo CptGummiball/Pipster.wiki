@@ -31,9 +31,22 @@ Directions are always seen **from the network**.
 | Extract | block → network |
 | Both | both directions |
 | Off | port disabled |
+| Accept | only on a side whose neighbour has **no storage of its own** (see below) |
 
-On Fabric, energy generators *push* energy into cables (the usual Fabric energy convention).
-A port must be set to **Extract** or **Both** to accept that push.
+New energy ports next to a block that only gives (a generator, the front of a
+[pulse amplifier](Overcharge-Pulse-Amplifier)) start in **Extract**. On NeoForge 1.21.9 and later this is only known
+for Pipster's own blocks. Saved ports never change their mode.
+
+Energy on Fabric: Extract and Both ports **actively pull** energy, like on NeoForge (since 1.1.0; config
+`fabricEnergyPull`). They also accept what a generator pushes in. Before 1.1.0 they only accepted pushes.
+
+### Accept port (new in 1.1.0)
+
+Some blocks push items or fluids out but offer no storage of their own, for example the AE2 Export Bus, Create
+funnels or Oritech item and fluid pipes. Normally no port appears next to them. Right-click such a side with the
+Conduit Wrench: the port screen offers only **Off** and **Accept**. In Accept the port takes what the block pushes in
+and **never pulls**; budgets, filter card, priority, redstone and claims work as on any port. If the block later
+offers a storage after all, the side becomes a normal port with all four modes.
 
 ### Redstone
 
@@ -83,6 +96,12 @@ The port screen shows why a port is or is not moving anything, for example:
 | Source only gives larger portions: use a higher pipe tier | the block (for example a cauldron) only hands out portions larger than this pipe moves per tick |
 | Protected by a claim | the block is in a claim that protects it against the owner of this pipe |
 | Switched off by a computer | redstone mode "Comp." and the computer has switched the port off |
+| Accepts pushes only | an accept port (see above) |
+| Machine only gives: set this port to Extract | an Insert port next to a block that only gives energy |
+| Extract pulls storage media out of this block | an Extract port at a drive (blocks in the tag `pipster:extract_warning`, e.g. ME Drive, ME Chest, QIO Drive Array) |
+
+**Quarantined** also covers blocks of other mods that do not undo a cancelled transfer correctly (Pipster checks
+the source afterwards). Such a port stays paused until you change its settings, so nothing can be duplicated or lost.
 
 ## Copy and paste
 

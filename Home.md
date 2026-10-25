@@ -1,9 +1,12 @@
 # Pipster Wiki
 
 Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, with five tiers,
-filters right at the port and channel-based tesseracts. It runs on **Fabric** and **NeoForge**.
+filters right at the port, channel-based tesseracts and the Energy Pulse Amplifier. It runs on
+**Fabric** and **NeoForge**. Pipster is part of the QuantaNetwork (Pipster, QuantaVolt, QuantaWorks,
+QuantaRift) and needs none of the other mods.
 
-> Current version: **1.0.0** for Minecraft 1.21.1 to 26.3. Optional support for Jade, CC: Tweaked,
+> Current version: **1.1.0 "Overcharge"** for Minecraft 1.21.1 to 26.3 (new: Energy Pulse Amplifier,
+> accept ports, Mekanism chemicals, Create Mechanical Arm, fixes for many other mods). Optional support for Jade, CC: Tweaked,
 > claim and team mods and permission mods is built in, see
 > [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
@@ -14,6 +17,7 @@ filters right at the port and channel-based tesseracts. It runs on **Fabric** an
 * [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench): modes, redstone, priority, distribution, profiles
 * [Filter and Rule Cards](Filter-and-Rule-Cards): what each card can do
 * [Tesseracts](Tesseracts): channels, access control, dimensions
+* [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier): store energy, release it in pulses
 * [Recipes](Recipes): all crafting recipes
 
 ## Reference

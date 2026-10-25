@@ -6,6 +6,7 @@
 * [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench)
 * [Filter and Rule Cards](Filter-and-Rule-Cards)
 * [Tesseracts](Tesseracts)
+* [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier)
 * [Recipes](Recipes)
 
 **Reference**
