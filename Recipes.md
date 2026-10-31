@@ -177,6 +177,20 @@ Ingredients: Gold Ingot ×4, Redstone Block ×2, Resonance Core ×2, Copper Bloc
 
 Ingredients: Netherite Ingot ×4, Quantum Core, Pulse Coil ×2, Nether Star, Capacitor Bank
 
+## Singularity energy cable (1.2.0)
+
+### Singularity Core ×4
+
+![Crafting recipe: Singularity Core ×4](images/recipes/singularity_core.png)
+
+Ingredients: Netherite Ingot ×4, Quantum Core ×4, Nether Star
+
+### Singularity Upgrade Bolt ×8
+
+![Crafting recipe: Singularity Upgrade Bolt ×8](images/recipes/singularity_bolt.png)
+
+Shapeless: Singularity Core
+
 ## Tier upgrades by crafting
 
 8 pipes of one tier around the core of the next tier give 8 pipes of the next tier.
@@ -216,6 +230,12 @@ Ingredients: Netherite Ingot ×4, Quantum Core, Pulse Coil ×2, Nether Star, Cap
 * Quantum Fluid Pipe ×8: Resonant Fluid Pipe ×8, Quantum Core
 * Quantum Gas Pipe ×8: Resonant Gas Pipe ×8, Quantum Core
 * Quantum Item Pipe ×8: Resonant Item Pipe ×8, Quantum Core
+
+### Singularity (T5 → T6, energy cables only)
+
+<img src="images/recipes/energy_cable_t6_upgrade.png" width="240" alt="Crafting recipe: Singularity Energy Cable ×8">
+
+* Singularity Energy Cable ×8: Quantum Energy Cable ×8, Singularity Core
 
 These recipes only accept **empty** pipes: pipes that still carry buffered resources or block data
 do not fit, so crafting never deletes resources. To upgrade a pipe that is already placed, use an

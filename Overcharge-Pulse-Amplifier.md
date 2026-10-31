@@ -22,7 +22,8 @@ is only possible while the store lasts.
   an **input**.
 * The front only gives. The amplifier also pushes into the block in front of it, through that block's normal energy
   interface; a Pipster cable there gets the energy through its normal port, with all its budgets. A thin cable
-  therefore limits the pulse.
+  therefore limits the pulse. On a Singularity or creative energy cable (1.2.0) the cable is wider than any pulse,
+  so the amplifier's own pulse limit applies (at most 64,000 E/t with 8 banks and the default config).
 * A new Pipster energy port in front of the amplifier starts in **Extract** mode automatically.
 
 ## Capacitor Banks

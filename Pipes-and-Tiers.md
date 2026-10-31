@@ -21,8 +21,24 @@ different kinds never connect. The pipe is not a tank you can fill from outside.
 | T3 Precision | 32 | 1,600 | 1,600 | 64,000 | 64 |
 | T4 Resonant | 128 | 6,400 | 6,400 | 512,000 | 256 |
 | T5 Quantum | 512 | 25,600 | 25,600 | 4,096,000 | 1,024 |
+| T6 Singularity (energy only) | – | – | – | 32,768,000 | – |
+| Supercalifragilisticexpialidocious Energy Cable (creative only) | – | – | – | 1,000,000,000,000 | – |
 
 These are balance values, not measurements.
+
+### Energy cables above Quantum (1.2.0)
+
+* **Singularity Energy Cable (T6):** eight times the Quantum cable. It exists only as an energy
+  cable; there are no item, fluid or gas pipes of this tier. Upgrade Quantum Energy Cables with a
+  Singularity Upgrade Bolt or by crafting (see [Recipes](Recipes)).
+* **Supercalifragilisticexpialidocious Energy Cable:** for creative mode only. It has no recipe and
+  no upgrade path and drops nothing when broken, so it never reaches survival play. Energy buffered
+  in it is lost when it is broken.
+  * Its rate is finite on purpose (10^12 E/t), so nothing can overflow.
+  * It follows the same budget rules as every other cable: a thinner cable between two of these
+    keeps its own limit.
+  * Machines of other mods still decide how much they accept. NeoForge energy storage takes at
+    most about 2.1 billion FE per call.
 
 ### How throughput works
 
@@ -56,6 +72,7 @@ There are two ways to upgrade.
 | Precision Upgrade Bolt | T2 → T3 |
 | Resonance Upgrade Bolt | T3 → T4 |
 | Quantum Upgrade Bolt | T4 → T5 |
+| Singularity Upgrade Bolt | T5 → T6 (energy cables only) |
 
 The pipe keeps its connections, port settings, cards and buffered content.
 

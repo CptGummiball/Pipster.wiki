@@ -20,6 +20,24 @@ Filters work on every pipe tier. A better card does not make the pipe faster.
    This is a **ghost pattern**: the item is not used up. Right-click clears the slot.
 3. Switch between **Allowlist** and **Denylist**.
 
+### Fluid and gas pipes: pick from a list (1.2.0)
+
+In fluid and gas pipes you do not need a filled container. Select a rule slot, type part of a name
+or an id into the text field, and pick an entry from the list that opens above it.
+
+* The list shows only what fits the pipe: fluid pipes list fluids, gas pipes list gaseous fluids,
+  gases of the Pipster API and, on NeoForge 1.21.1 with Mekanism, Mekanism chemicals. Each entry
+  shows its type.
+* If two entries have the same name (for example "Oil" from two mods), each shows its mod in
+  brackets.
+* Start with `#` to list the fluid tags of the pipe's type. "Everything from <mod>" sets a rule for
+  a whole mod. Tags and mods need an Advanced or Precision card, like the buttons below.
+* Use the arrow keys to move, Tab or Enter to pick, Esc to hide the list; the mouse works too.
+  Enter without a selection sets exactly what you typed (`#…` as a tag, `mod:name` as an id).
+* The server checks every entry: a fluid pipe never takes a gas id and the other way round.
+
+Item pipes keep the plain text field; set item rules by clicking with the item.
+
 With an Advanced or Precision card you can also:
 
 * **#Tag**: type a tag into the text field and press #Tag to turn the selected rule into a tag

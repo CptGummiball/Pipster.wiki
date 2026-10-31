@@ -1,6 +1,6 @@
 # Supported Versions
 
-Pipster 1.1.0 supports **Minecraft 1.21.1 to 26.3** on **Fabric** and **NeoForge**. Some files
+Pipster 1.2.0 supports **Minecraft 1.21.1 to 26.3** on **Fabric** and **NeoForge**. Some files
 cover several Minecraft versions. Such a file is offered only where it was started and tested
 **unchanged on every version it lists**. There is no file that claims an open range.
 
@@ -8,17 +8,17 @@ cover several Minecraft versions. Such a file is offered only where it was start
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21.1 | `pipster-1.1.0+mc1.21.1-fabric.jar` | `pipster-1.1.0+mc1.21.1-neoforge.jar` |
-| 1.21.2, 1.21.3, 1.21.4 | `pipster-1.1.0+mc1.21.2-1.21.4-fabric.jar` | `pipster-1.1.0+mc1.21.2-1.21.4-neoforge.jar` |
-| 1.21.5 | `pipster-1.1.0+mc1.21.5-fabric.jar` | `pipster-1.1.0+mc1.21.5-neoforge.jar` |
-| 1.21.6, 1.21.7, 1.21.8 | `pipster-1.1.0+mc1.21.6-1.21.8-fabric.jar` | `pipster-1.1.0+mc1.21.6-1.21.8-neoforge.jar` |
-| 1.21.9 | `pipster-1.1.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.1.0+mc1.21.9-neoforge.jar` |
-| 1.21.10 | `pipster-1.1.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.1.0+mc1.21.10-neoforge.jar` |
-| 1.21.11 | `pipster-1.1.0+mc1.21.11-fabric.jar` | `pipster-1.1.0+mc1.21.11-neoforge.jar` |
-| 26.1, 26.1.1 | `pipster-1.1.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.1.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.2 | `pipster-1.1.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.1.0+mc26.1.2-neoforge.jar` |
-| 26.2 | `pipster-1.1.0+mc26.2-fabric.jar` | `pipster-1.1.0+mc26.2-neoforge.jar` |
-| 26.3 | `pipster-1.1.0+mc26.3-fabric.jar` | `pipster-1.1.0+mc26.3-neoforge.jar` |
+| 1.21.1 | `pipster-1.2.0+mc1.21.1-fabric.jar` | `pipster-1.2.0+mc1.21.1-neoforge.jar` |
+| 1.21.2, 1.21.3, 1.21.4 | `pipster-1.2.0+mc1.21.2-1.21.4-fabric.jar` | `pipster-1.2.0+mc1.21.2-1.21.4-neoforge.jar` |
+| 1.21.5 | `pipster-1.2.0+mc1.21.5-fabric.jar` | `pipster-1.2.0+mc1.21.5-neoforge.jar` |
+| 1.21.6, 1.21.7, 1.21.8 | `pipster-1.2.0+mc1.21.6-1.21.8-fabric.jar` | `pipster-1.2.0+mc1.21.6-1.21.8-neoforge.jar` |
+| 1.21.9 | `pipster-1.2.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.2.0+mc1.21.9-neoforge.jar` |
+| 1.21.10 | `pipster-1.2.0+mc1.21.9-1.21.10-fabric.jar` | `pipster-1.2.0+mc1.21.10-neoforge.jar` |
+| 1.21.11 | `pipster-1.2.0+mc1.21.11-fabric.jar` | `pipster-1.2.0+mc1.21.11-neoforge.jar` |
+| 26.1, 26.1.1 | `pipster-1.2.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.2.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.2 | `pipster-1.2.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.2.0+mc26.1.2-neoforge.jar` |
+| 26.2 | `pipster-1.2.0+mc26.2-fabric.jar` | `pipster-1.2.0+mc26.2-neoforge.jar` |
+| 26.3 | `pipster-1.2.0+mc26.3-fabric.jar` | `pipster-1.2.0+mc26.3-neoforge.jar` |
 
 ## What "tested" means
 
@@ -103,8 +103,10 @@ Oritech, Powah!, Mekanism, Create, Applied Energistics 2 and Immersive Machinery
 
 ## Moving worlds between versions
 
-* **Updating Pipster from 1.0.0 to 1.1.0** keeps everything; no conversion is needed. This was tested with a world
-  written by 1.0.0 on 1.21.1 and 26.3 (both loaders).
+* **Updating Pipster from 1.1.0 to 1.2.0** keeps everything; no conversion is needed. The save format did not
+  change; 1.2.0 only adds new blocks and items. This was tested with a world written by 1.1.0 on 1.21.1 and 26.3
+  (both loaders).
+* **Updating Pipster from 1.0.0 to 1.1.0** keeps everything as well (tested the same way).
 
 * Updating Minecraft (and using the matching Pipster file) keeps pipes, settings, buffers and
   channels. The save format is the same in all versions.

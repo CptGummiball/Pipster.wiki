@@ -15,6 +15,31 @@
 
 ## Measured numbers
 
+### 1.2.0 compared with 1.1.0
+
+Pipster 1.2.0 does the same work with fewer steps and much less memory per tick: the budgets of a route are built
+once per route, the budgets of one transfer are booked in one call, and pipe buffers tell their neighbours about
+changes once per tick instead of after every single change. Throughput, limits and results are the same as in 1.1.0.
+
+Measured on 2026-10-31 on the machine described below, scene "50,000 pipes, 500 active ports". 1.1.0 and 1.2.0 ran
+in alternating order through the night (8 rounds each on 1.21.1, 4 rounds each on 26.3; each run 1 minute warm-up
+and 5 minutes of measurement). Medians of Pipster's own time per tick:
+
+| Minecraft / loader | Mean, 1.1.0 → 1.2.0 | p95, 1.1.0 → 1.2.0 |
+|---|---|---|
+| 1.21.1 Fabric | 3.38 → 2.99 ms (−11 %) | 4.95 → 4.40 ms (−11 %) |
+| 1.21.1 NeoForge | 3.03 → 2.73 ms (−10 %) | 4.52 → 4.17 ms (−8 %) |
+| 26.3 Fabric | −11 % | −10 % |
+| 26.3 NeoForge | no measurable change | no measurable change |
+
+* On 1.21.1, 1.2.0 was faster in every one of the 8 rounds on both loaders. On 26.3 Fabric the result points the same
+  way, but 4 rounds are only an indication.
+* Memory allocated per tick in the same scene, 1.21.1 Fabric: 564 KB with 1.1.0, 236 KB with 1.2.0.
+* The 26.3 servers were slower that night for **both** versions than in the 1.1.0 measurement below (cause not
+  found), so only the relative change is given for 26.3.
+
+### 1.1.0 measurement
+
 Measured for Pipster 1.1.0 on 2026-10-26 on one machine: Intel Core i7-13700H (20 threads), 32 GB RAM,
 Windows 11 (power mode "best performance", nothing else running), dedicated server without other mods,
 Minecraft 1.21.1 (Java 21) and 26.3 (Java 25). Each scene ran 3 times: 1 minute warm-up, then 5 minutes (6000
