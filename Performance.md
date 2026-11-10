@@ -15,6 +15,10 @@
 
 ## Measured numbers
 
+**1.3.0 was not measured again.** It only changes models, textures and the refresh of the port screen; the
+transport code did not change in a way that matters for performance. The newest numbers below were measured with
+**Pipster 1.2.0**, not with 1.3.0.
+
 ### 1.2.0 compared with 1.1.0
 
 Pipster 1.2.0 does the same work with fewer steps and much less memory per tick: the budgets of a route are built

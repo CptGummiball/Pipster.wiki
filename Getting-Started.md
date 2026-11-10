@@ -18,7 +18,10 @@ Place two chests and connect them with a line of Copper Item Pipes.
 * Pipes of the same kind connect to each other, whatever their tier.
 * Different kinds (item, fluid, gas, energy) never connect.
 * A pipe connects to a machine or container only if that block offers the right interface on
-  that side. The connection gets a thicker **port** (a flange) where the pipe meets the block.
+  that side. Where the pipe meets the block, it ends in a flange with four bolts: that is the
+  **port**. Between two pipes you see a slim coupling instead.
+* The tube shows the kind (square copper tube = item pipe), the colour of the node in the middle shows
+  the tier (copper = T1). See [Pipes and Tiers](Pipes-and-Tiers#how-to-recognise-a-pipe-new-look-in-130).
 
 ## 3. Set one port to Extract
 

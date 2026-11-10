@@ -84,10 +84,28 @@ If mod X offers the standard item, fluid or energy interfaces of your loader, ve
 Jade, CC: Tweaked, Open Parties and Claims, FTB Chunks, FTB Teams and permission mods have extra
 support built in. Please report problems with other mods.
 
+### How do I tell the pipes and tiers apart?
+
+Since 1.3.0 the tube shows the kind: square copper tube = items, round iron-grey tube = fluids,
+round petrol (dark teal) tube = gas, narrow anthracite cable with rings = energy. The colour of the
+node in the middle and of the flange shows the tier: copper, gold, emerald, lapis, amethyst and (energy
+only) redstone red. See [Pipes and Tiers](Pipes-and-Tiers#how-to-recognise-a-pipe-new-look-in-130).
+
 ### Is there a single jar for all versions?
 
-No, on purpose. Some files cover a few neighbouring versions, but only where the very same file
-was tested on each of them. See [Supported Versions](Supported-Versions).
+No, on purpose. Since 1.3.0 there is one file per Minecraft version and loader, for 1.21.1, 1.21.11,
+26.1.2, 26.2 and 26.3. See [Supported Versions](Supported-Versions).
+
+### My Minecraft version has no 1.3.0 file.
+
+Use Pipster 1.2.0; it stays available for 1.21.1 to 26.3 and keeps working. Builds for further
+versions only come back if enough players ask for them in the
+[issue tracker](https://github.com/CptGummiball/Pipster/issues).
+
+### The port screen still says "offline" although the chunk is loaded.
+
+Fixed in 1.3.0: the status line now updates while the screen is open. In 1.2.0 and older, close and
+open the screen again.
 
 ### Can I use Pipster in my modpack?
 

@@ -12,19 +12,40 @@
 A pipe position holds exactly one kind. Pipes of the same kind connect regardless of tier;
 different kinds never connect. The pipe is not a tank you can fill from outside.
 
+## How to recognise a pipe (new look in 1.3.0)
+
+**The tube shows the kind, the node and the flange show the tier.**
+
+| Kind | Tube |
+|---|---|
+| Item Pipe | square copper tube |
+| Fluid Pipe | round iron-grey tube |
+| Gas Pipe | round petrol (dark teal) tube |
+| Energy Cable | narrower square anthracite cable with fine insulation rings |
+
+* The **node** is the chamfered cube in the middle of every pipe. Its colour is the tier (see the
+  table below).
+* Where a pipe meets a machine, it ends in a **flange with four bolts** in the tier colour. That is
+  the port.
+* Between two pipes there is a slim **coupling**.
+* An open side shows only the node.
+* All pipes and cables are narrow shapes, never full blocks. The hitbox follows the pipe.
+
+The new look changes nothing else: throughput, tiers, recipes and behaviour are the same as in 1.2.0.
+
 ## Tiers
 
-| Tier | Items/t | Fluid mB/t | Gas units/t | Energy E/t | Item batch |
-|---|---:|---:|---:|---:|---:|
-| T1 Copper | 2 | 100 | 100 | 1,000 | 8 |
-| T2 Reinforced | 8 | 400 | 400 | 8,000 | 32 |
-| T3 Precision | 32 | 1,600 | 1,600 | 64,000 | 64 |
-| T4 Resonant | 128 | 6,400 | 6,400 | 512,000 | 256 |
-| T5 Quantum | 512 | 25,600 | 25,600 | 4,096,000 | 1,024 |
-| T6 Singularity (energy only) | – | – | – | 32,768,000 | – |
-| Supercalifragilisticexpialidocious Energy Cable (creative only) | – | – | – | 1,000,000,000,000 | – |
+| Tier | Node and flange | Items/t | Fluid mB/t | Gas units/t | Energy E/t | Item batch |
+|---|---|---:|---:|---:|---:|---:|
+| T1 Copper | copper | 2 | 100 | 100 | 1,000 | 8 |
+| T2 Reinforced | gold | 8 | 400 | 400 | 8,000 | 32 |
+| T3 Precision | emerald green | 32 | 1,600 | 1,600 | 64,000 | 64 |
+| T4 Resonant | lapis blue | 128 | 6,400 | 6,400 | 512,000 | 256 |
+| T5 Quantum | amethyst purple | 512 | 25,600 | 25,600 | 4,096,000 | 1,024 |
+| T6 Singularity (energy only) | redstone red | – | – | – | 32,768,000 | – |
+| Supercalifragilisticexpialidocious Energy Cable (creative only) | magenta, white bolts | – | – | – | 1,000,000,000,000 | – |
 
-These are balance values, not measurements.
+The rates are balance values, not measurements.
 
 ### Energy cables above Quantum (1.2.0)
 
@@ -57,8 +78,8 @@ These are balance values, not measurements.
 
 ### Mixing tiers
 
-You can mix tiers in one network. Each segment is limited by its own tier. Hover over a pipe item
-to see its throughput.
+You can mix tiers in one network. Each segment is limited by its own tier; the colour of its node
+shows which tier it is. Hover over a pipe item to see its throughput.
 
 ## Upgrading
 

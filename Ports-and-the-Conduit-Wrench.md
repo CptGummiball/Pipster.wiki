@@ -1,8 +1,8 @@
 # Ports and the Conduit Wrench
 
 A **port** is the place where a pipe touches a block that can take or give resources. Ports
-appear on their own when you place a pipe next to such a block. All settings and cards belong to
-the port, not to a separate filter block.
+appear on their own when you place a pipe next to such a block; you recognise them by the flange
+with four bolts. All settings and cards belong to the port, not to a separate filter block.
 
 ## The Conduit Wrench
 
@@ -79,7 +79,8 @@ With a [Rule Card](Filter-and-Rule-Cards#rule-card) in the port:
 
 ## The status line
 
-The port screen shows why a port is or is not moving anything, for example:
+The port screen shows why a port is or is not moving anything. Since 1.3.0 the status line updates
+while the screen is open (before, only when the screen was opened or a card changed). Examples:
 
 | Status | Meaning |
 |---|---|

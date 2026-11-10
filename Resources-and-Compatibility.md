@@ -169,11 +169,14 @@ wrench. Pipster's own actions still need the Conduit Wrench.
 
 Automated tests use vanilla blocks (chests, cauldrons) and Pipster's own test blocks for energy and gas, and they
 run again with each supported integration mod installed. Since 1.1.0 they also run with real partner mods and send
-items, fluids and energy **through their blocks and back**, checking that nothing is lost or created:
+items, fluids and energy **through their blocks and back**, checking that nothing is lost or created.
+
+The table shows the runs with the **1.3.0** files (release check 2026-11-08; same result as 1.2.0 on these five
+Minecraft versions).
 
 | Mod | Where (runs) | Blocks in the round trips |
 |---|---|---|
-| Storage Drawers | 1.21.1, 1.21.4, 1.21.5, 1.21.8, 1.21.10, 1.21.11, 26.1.2, 26.2, 26.3 – both loaders | drawers, compacting drawers |
+| Storage Drawers | 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 – both loaders | drawers, compacting drawers |
 | Sophisticated Storage | NeoForge on the same versions; Fabric 1.21.1 (unofficial port) | barrel |
 | Energized Power | as Storage Drawers | battery box, fluid tank |
 | Oritech | 1.21.1 both loaders; NeoForge 26.1.2 (beta) | energy storage, tank |
@@ -182,5 +185,5 @@ items, fluids and energy **through their blocks and back**, checking that nothin
 | Create | NeoForge 1.21.1 | fluid tank, Mechanical Arm |
 | AE2 (+ Applied Mekanistics), Immersive Machinery | see [Supported Versions](Supported-Versions) | start and run together |
 
-The mod was also played by hand with these mods. That is not a promise that every block of every mod works; if you
+Pipster 1.2.0 and older were also played by hand with these mods. That is not a promise that every block of every mod works; if you
 find one that does not, please report it on the issue tracker.

@@ -5,15 +5,16 @@ Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, 
 **Fabric** and **NeoForge**. Pipster is part of the QuantaNetwork (Pipster, QuantaVolt, QuantaWorks,
 QuantaRift) and needs none of the other mods.
 
-> Current version: **1.2.0** for Minecraft 1.21.1 to 26.3 (new: Singularity Energy Cable, a creative-only
-> energy cable, a filter field with suggestions for fluid and gas pipes, less server time per tick). Optional support for Jade, CC: Tweaked,
-> claim and team mods and permission mods is built in, see
-> [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
+> Current version: **1.3.0** for Minecraft 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3 (new: a new look for
+> all pipes and cables, where the tube shows the kind and the node shows the tier; the port screen's status line
+> updates while it is open). For other Minecraft versions, Pipster 1.2.0 stays available (see
+> [Supported Versions](Supported-Versions)). Optional support for Jade, CC: Tweaked, claim and team mods and
+> permission mods is built in, see [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
 ## Start here
 
 * [Getting Started](Getting-Started): your first item pipe in five minutes
-* [Pipes and Tiers](Pipes-and-Tiers): the four pipe kinds, tiers, throughput and upgrades
+* [Pipes and Tiers](Pipes-and-Tiers): the four pipe kinds, how to recognise them, tiers, throughput and upgrades
 * [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench): modes, redstone, priority, distribution, profiles
 * [Filter and Rule Cards](Filter-and-Rule-Cards): what each card can do
 * [Tesseracts](Tesseracts): channels, access control, dimensions
