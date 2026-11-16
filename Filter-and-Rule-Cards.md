@@ -8,10 +8,13 @@ port.
 |---|---:|---|
 | Basic Filter Card | 9 | exact item/fluid/gas id, allowlist or denylist |
 | Advanced Filter Card | 27 | tags, mod namespace, exact component comparison |
-| Precision Filter Card | 54 | quantity rules: "keep N in the source", "fill the target up to N" |
+| Precision Filter Card | 54 | everything of the Advanced card, plus quantity rules: "keep N in the source", "fill the target up to N" |
 | Rule Card | – | port rate limit, energy reserve |
 
 Filters work on every pipe tier. A better card does not make the pipe faster.
+
+Since 1.4.1 the card tooltips say what each card adds. The Precision Filter Card: "Adds quantity rules: keep X in
+the source, fill the target up to X (Qty button in the port screen)".
 
 ## Setting up rules
 
@@ -38,6 +41,21 @@ or an id into the text field, and pick an entry from the list that opens above i
 
 Item pipes keep the plain text field; set item rules by clicking with the item.
 
+### Drag from JEI or REI (1.4.1)
+
+With [JEI](https://modrinth.com/mod/jei) or [REI](https://modrinth.com/mod/rei) installed, drag an entry from the
+recipe viewer onto a rule slot of the port screen to set it as the pattern:
+
+* Item pipes take items; fluid pipes take normal fluids; gas pipes take gaseous fluids (fluids in
+  `#pipster:gaseous`).
+* Only the id is sent. The server checks the open port, your rights and that the id fits the pipe. No item is ever
+  created, and nothing is taken from the recipe viewer into your inventory.
+* Only rule slots that the installed filter card unlocks accept a drop.
+* Item components (enchantments, names) are not taken over by a drag. For an exact pattern with components, click
+  the slot with the real item in your hand, as before.
+
+Neither mod is required. Without them, the port screen works as before.
+
 With an Advanced or Precision card you can also:
 
 * **#Tag**: type a tag into the text field and press #Tag to turn the selected rule into a tag
@@ -47,6 +65,26 @@ With an Advanced or Precision card you can also:
   or a custom name). Hover over the rule to see which components it compares.
 * **Qty** (Precision card): cycle the quantity rule of the selected rule; the amount comes from
   the text field.
+
+## Separate filters for insert and extract
+
+Since 1.4.1 a port in mode **Both** can filter the two directions separately: one list for what goes **into** the
+block (in) and one for what comes **out** of it (out). Example: a port at a machine that puts only ores in and
+takes only ingots out.
+
+* The button under the card slots shows **"Filter: both"** (one filter for both directions, as before 1.4.1),
+  **"Filter: in"** or **"Filter: out"**.
+* Click: switch to separate filters (the out list starts as a copy of the current list), then switch between
+  in and out. The grid shows and edits the selected list.
+* Sneak + click: back to one filter. The out list is discarded.
+* The installed filter card unlocks **both lists** with the same number of rules and the same features. No extra
+  card is needed.
+* Allowlist/denylist and quantity rules belong to each list. "Keep N in the source" applies when the port takes
+  out of the block, "fill the target up to N" when it puts into the block.
+* In the modes Insert and Extract the port has one filter, as before. If you switch a port with separate filters
+  to another mode, the in list is the one that counts.
+* [Jade and WTHIT](Resources-and-Compatibility#jade-and-wthit) show "separate in/out filters" on such a port.
+* Separate filters are copied with a profile.
 
 ## How rules are evaluated
 
@@ -78,4 +116,6 @@ Energy has no filter card rules (there is nothing to tell apart). Use the Rule C
 
 * Cards are real items in the port. They drop when the pipe is broken.
 * They cannot be inserted or extracted by hoppers or other automation.
-* Copy/paste with the wrench copies settings, never cards.
+* Copy/paste with the wrench copies settings and remembers which cards the port had. Pasting moves matching
+  cards from your inventory into the port; it never creates cards. See
+  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#copy-and-paste).

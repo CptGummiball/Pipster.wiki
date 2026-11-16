@@ -32,11 +32,29 @@ therefore supports gas in two ways:
 1. **The Pipster gas API** (`pipster:gas`): mods can register gases and offer a gas handler.
    See [For Mod Developers](For-Mod-Developers).
 2. **Gaseous fluids** (`pipster:fluid_gas`): any fluid listed in the fluid tag
-   `#pipster:gaseous` travels in **gas pipes** instead of fluid pipes. The tag is empty by
-   default; add fluids with a datapack.
+   `#pipster:gaseous` travels in **gas pipes** instead of fluid pipes. Since 1.4.1 the tag lists
+   gaseous fluids of some other mods (see below); add more fluids with a datapack.
 
 A gas pipe network carries only one of these kinds at a time. Pipster never converts between
 them.
+
+### Gaseous fluids of other mods (1.4.1)
+
+Some mods model gases as fluids. Since 1.4.1 these fluids are in `#pipster:gaseous`, so they travel in **gas
+pipes**, not in fluid pipes:
+
+* **Ad Astra:** oxygen, hydrogen
+* **Modern Industrialization:** its gases and steams (acetylene, argon, chlorine, deuterium, ethylene, helium,
+  helium-3, helium plasma, hydrogen, methane, nitrogen, oxygen, tritium, vinyl chloride, steam, high-pressure steam,
+  heavy water steam, high-pressure heavy water steam)
+* **Tech Reborn:** compressed air, deuterium, fluorine, helium, helium-3, helium plasma, hydrogen, methane,
+  nitrogen, nitrogen dioxide, tritium
+
+The entries are optional: the tag loads without these mods, and none of them is required.
+
+**Existing worlds:** if one of these fluids is in the buffer of a **fluid pipe** when you update to 1.4.1, it
+becomes a locked entry. It is kept and saved unchanged, never lost, but the fluid pipe no longer delivers it. To keep
+the behaviour of 1.3.0, a datapack can replace the tag (`"replace": true`) with an empty list.
 
 ### Mekanism
 
@@ -58,13 +76,25 @@ Pipster contains optional support for the following mods. **None of them is requ
 is not installed, Pipster behaves exactly as without the integration. Which Minecraft versions
 have which integration is listed under [Supported Versions](Supported-Versions#integrations).
 
-### Jade
+### Jade and WTHIT
 
 Looking at a pipe shows the port of the side you look at: side, mode and status (for example
-"West: Extract · Active"). Looking at the pipe centre lists all its ports. A tesseract shows its
-sides and the bound channel per resource type. **Channel names are only shown to players who
-have access** to the channel; others see "channel without access". The server decides what is
-sent.
+"West: Extract · Active"). Since 1.4.1 it also shows a chosen face of the target block (when it is
+not the facing side) and "separate in/out filters". Looking at the pipe centre lists all its ports.
+A tesseract shows its sides and the bound channel per resource type. A pulse amplifier shows its
+charge and status. **Channel names are only shown to players who have access** to the channel;
+others see "channel without access". The server decides what is sent.
+
+**WTHIT** (since 1.4.1) shows the same information as Jade, with the same access rule. Jade and
+WTHIT are both optional; use either one.
+
+### JEI and REI (1.4.1)
+
+Drag an item (item pipes) or a fluid (fluid and gas pipes) from the recipe viewer onto a rule slot
+of the port screen to set it as the filter pattern. Only the id is sent; the server checks the open
+port, your rights and that the id fits the pipe. No item is ever created. Item components are not
+taken over; click with the item in your hand for that. Details:
+[Filter and Rule Cards](Filter-and-Rule-Cards#drag-from-jei-or-rei-140).
 
 ### CC: Tweaked
 
@@ -77,7 +107,7 @@ off by a computer" while it is off. Channel names are never available to compute
 cannot pick channels. The redstone option "Comp." only appears when CC: Tweaked is installed.
 All methods: [API for mod developers](https://github.com/CptGummiball/Pipster/blob/main/api/README.md#cc-tweaked).
 
-### Claims: Open Parties and Claims, FTB Chunks
+### Claims: Open Parties and Claims, FTB Chunks, Flan
 
 Pipes remember who placed them. A port does not take from or put into a block that a claim
 protects against that player:
@@ -87,6 +117,9 @@ protects against that player:
   claim settings).
 * **FTB Chunks:** a pipe can reach into a claimed chunk only if its owner is a member or ally of
   the claiming team.
+* **Flan** (since 1.4.1): pipes and tesseracts do not reach across a claim border unless both
+  sides allow it with Flan's "piston border" flag. This is the rule Flan applies to pistons. It
+  depends only on the positions, so it also works while the owner is offline.
 
 Such a port moves nothing and shows "Protected by a claim". Pipes of different players also do
 not join across such a claim border. Claims are re-checked every 30 seconds, so a claim made later
@@ -122,6 +155,18 @@ exactly as before.
 
 The Conduit Wrench is in the item tag `c:tools/wrench`, so other mods can recognise it as a
 wrench. Pipster's own actions still need the Conduit Wrench.
+
+## Moving Pipster blocks (Carry On, Create, Mekanism cardboard box)
+
+Carry On, Create contraptions and the Mekanism cardboard box move a block with its data: they save the block's
+data, remove it without drops and place it again at the target. Since 1.4.1 automated tests do exactly this with a
+pipe (with buffered content and a filter card) and a tesseract (with a channel binding):
+
+* buffers, filter cards and channel bindings move with the block,
+* nothing is dropped or duplicated,
+* the network is rebuilt and keeps working afterwards.
+
+Nothing had to change in Pipster for this. Carry On also starts together with Pipster in the partner runs.
 
 
 
@@ -164,6 +209,9 @@ wrench. Pipster's own actions still need the Conduit Wrench.
 * **Solar panels** of Energized Power and Powah! only give energy downwards.
 * **Powah!:** reactor parts are in `#pipster:energy_no_insert`, so ports never push energy back into the reactor.
 * **Immersive Machinery:** has only vehicles, no blocks with storage; use a hopper or chest as a bridge.
+* **Tech Reborn:** energy storage and tanks were in the automated round trips; its storage units were not.
+* **Brewing stands and other blocks with sided slots:** choose the face the port uses, see
+  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#face-of-the-target-block-new-in-140).
 
 ## Tested
 
@@ -171,8 +219,8 @@ Automated tests use vanilla blocks (chests, cauldrons) and Pipster's own test bl
 run again with each supported integration mod installed. Since 1.1.0 they also run with real partner mods and send
 items, fluids and energy **through their blocks and back**, checking that nothing is lost or created.
 
-The table shows the runs with the **1.3.0** files (release check 2026-11-08; same result as 1.2.0 on these five
-Minecraft versions).
+The runs with the **1.4.1** files passed on 2026-11-16 (318 runs, none failed; Open Parties and Claims
+is checked on the dedicated server, because it cannot start on a game-test server).
 
 | Mod | Where (runs) | Blocks in the round trips |
 |---|---|---|
@@ -180,10 +228,16 @@ Minecraft versions).
 | Sophisticated Storage | NeoForge on the same versions; Fabric 1.21.1 (unofficial port) | barrel |
 | Energized Power | as Storage Drawers | battery box, fluid tank |
 | Oritech | 1.21.1 both loaders; NeoForge 26.1.2 (beta) | energy storage, tank |
-| Powah! | NeoForge 1.21.1, 26.1.2 (alpha) | energy cell |
+| Powah! | NeoForge 1.21.1; 26.1.2, 26.2, 26.3 (alpha builds) | energy cell |
+| Tech Reborn | Fabric 1.21.1, 26.1.2, 26.2, 26.3 | energy storage, tank |
 | Mekanism | NeoForge 1.21.1 | energy cube, fluid tank, chemical tanks |
 | Create | NeoForge 1.21.1 | fluid tank, Mechanical Arm |
 | AE2 (+ Applied Mekanistics), Immersive Machinery | see [Supported Versions](Supported-Versions) | start and run together |
+| Carry On, Tom's Simple Storage (1.4.1) | 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 – both loaders | start and run together |
+
+The integrations JEI, REI, WTHIT and Flan (1.4.1) also start together with Pipster on all five versions, both
+loaders. Their client runs end at the title screen; the recipe viewer drag and the WTHIT tooltip in a world are part
+of the manual test.
 
 Pipster 1.2.0 and older were also played by hand with these mods. That is not a promise that every block of every mod works; if you
 find one that does not, please report it on the issue tracker.

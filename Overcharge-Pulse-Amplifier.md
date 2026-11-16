@@ -95,5 +95,5 @@ from a full store lasts about 1.6 s without banks and about 7 s with 8 banks (lo
 ## With other mods
 
 * Any energy cable or machine with the normal energy interface can feed the inputs and take from the front.
-* [Jade](Resources-and-Compatibility#jade) shows charge and status; [CC: Tweaked](Resources-and-Compatibility#cc-tweaked)
+* [Jade or WTHIT](Resources-and-Compatibility#jade-and-wthit) shows charge and status; [CC: Tweaked](Resources-and-Compatibility#cc-tweaked)
   has `getAmplifier()` (stored, capacity, mode, status, input, output).

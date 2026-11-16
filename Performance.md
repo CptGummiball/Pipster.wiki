@@ -15,9 +15,29 @@
 
 ## Measured numbers
 
-**1.3.0 was not measured again.** It only changes models, textures and the refresh of the port screen; the
-transport code did not change in a way that matters for performance. The newest numbers below were measured with
-**Pipster 1.2.0**, not with 1.3.0.
+### 1.4.1 compared with 1.3.0
+
+1.4.1 adds port settings and integrations; the transport code only gained the face choice, the separate out filter
+and the crafter rule. To check that, 1.3.0 and the development build of 1.4.1 **without the crafter rule** ran in
+alternating order on 2026-11-14 on the machine described below,
+scene "50,000 pipes, 500 active ports" (8 rounds each on 1.21.1, 4 rounds each on 26.3; each run 1 minute warm-up
+and 5 minutes of measurement). Medians of Pipster's own time per tick:
+
+| Minecraft / loader | Mean, 1.3.0 → 1.4.1 | p95, 1.3.0 → 1.4.1 |
+|---|---|---|
+| 1.21.1 Fabric | 2.73 → 2.75 ms | 4.27 → 4.32 ms |
+| 1.21.1 NeoForge | 2.60 → 2.50 ms | 4.20 → 4.10 ms |
+| 26.3 Fabric | 2.70 → 2.66 ms | 4.28 → 4.27 ms |
+| 26.3 NeoForge | 2.72 → 2.98 ms | 4.69 → 4.89 ms |
+
+* **No measurable difference** on any of the four. On every one of them each version was faster in some rounds and
+  slower in others; the +10 % on 26.3 NeoForge comes from a single round.
+* On 1.21.1, from the fifth round on, **both** versions were about 0.8 ms slower than in the first four rounds (cause
+  not found). The alternating order spreads this evenly over both versions, but it is why absolute numbers from
+  different evenings, like the 1.2.0 numbers below, should not be compared directly.
+* The crafter rule (`#pipster:no_extract`) was added after this measurement: one block tag check when a port looks
+  up its target block. It was not measured separately.
+* 1.3.0 was not measured on its own: it only changed models, textures and the refresh of the port screen.
 
 ### 1.2.0 compared with 1.1.0
 
@@ -77,4 +97,5 @@ check every 30 seconds; that was not measured separately.
 * Prefer a few busy ports over many ports that rarely have work.
 * Use higher tiers instead of many parallel low-tier lines.
 * Filters are cheap, but hundreds of rules on every port add up.
-* If a network shows "Network too large", split it with the wrench (sneak + right-click an arm).
+* If a network shows "Network too large", split it with the wrench (left-click an arm; with classic controls
+  sneak + right-click an arm).

@@ -22,6 +22,7 @@ promises. Measure before and after you change them.
 | `quarantineTicks` | 1200 | 20 – 72,000 | How long a misbehaving foreign block is paused (1200 ticks = 1 minute). |
 | `acceptForeignPush` | true | true/false | Whether Extract/Both ports accept items, fluids and gas that other blocks push in (e.g. machines with auto-output). Energy pushes are always accepted. |
 | `fabricEnergyPull` | true | true/false | Fabric only (1.1.0): Extract/Both energy ports actively pull energy. `false` = only accept pushes, as in 1.0.0. |
+| `wrenchClassicControls` | false | true/false | 1.4.1: `true` restores the wrench controls of 1.3.0 (right-click opens the port screen, sneak + right-click disconnects an arm, left-click does nothing). `false` = right-click switches the port mode, sneak + right-click opens the port screen, left-click disconnects or reconnects an arm, sneak + left-click pastes the copy profile. See [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-server-option). |
 | `lateHandlerRecheckTicks` | 100 | 0 – 72,000 | Fabric: how often a pipe side without a port next to a block re-checks whether the block now offers storage (0 = never). NeoForge is told by the loader. |
 | `handlerRefreshTicks` | 200 | 0 – 72,000 | NeoForge: ports look up their neighbour's handler again after this many ticks, for blocks that never report changes (0 = never). |
 
@@ -48,9 +49,18 @@ tick. Nothing is lost.
 ## Datapack options
 
 * Fluid tag `#pipster:gaseous`: fluids in this tag travel in gas pipes, see
-  [Resources and Compatibility](Resources-and-Compatibility).
+  [Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-140). Default content
+  since 1.4.1: optional entries for gaseous fluids of Ad Astra, Modern Industrialization and Tech Reborn (they load
+  without these mods). A datapack with `"replace": true` and an empty list restores the empty tag of 1.3.0.
 * Block tag `#pipster:energy_no_insert` (1.1.0): ports never push energy into these blocks. Default content: the
   reactor parts of Powah! (they would send the energy back into the reactor).
+* Block tag `#pipster:no_extract` (1.4.1): Pipster never takes anything out of these blocks; ports and tesseract
+  sides still put things in and take what the block pushes out. Default content: the crafter (its slots are the
+  crafting grid; it pushes the result out of its front). A datapack with `"replace": true` and an empty list
+  restores the behaviour of 1.3.0.
+* Block tag `#pipster:insert_one_by_one` (1.4.1): items go into these blocks one at a time, so a block that decides
+  per item which slot it fills sees every single item, like from a hopper. Default content: the crafter (it fills
+  its grid evenly only item by item).
 * Block tag `#pipster:extract_warning` (1.1.0): Extract ports at these blocks show a warning that they may pull
   storage media out. Default content: AE2 ME Drive, ME Chest, IO Port, Mekanism QIO Drive Array.
 * All recipes can be replaced with a datapack. Upgrade recipes use the recipe type

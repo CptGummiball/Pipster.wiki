@@ -28,9 +28,16 @@ Place two chests and connect them with a line of Copper Item Pipes.
 Every new port starts as **Insert**: the network delivers into the block. Nothing is pulled out
 yet, so nothing moves.
 
-Right-click the port at the source chest with the **Conduit Wrench**. In the port screen, click
-the mode button until it says **Extract**. Items now flow from that chest into the network and
-from there into every port set to Insert.
+Right-click the port at the source chest with the **Conduit Wrench**. Each right-click switches
+to the next mode: Insert → Extract → Both → Off. One right-click sets it to **Extract**; the action
+bar shows the new mode (for example "West: Extract"). Items now flow from that chest into the
+network and from there into every port set to Insert.
+
+To change more settings (filters, priority, redstone ...), **sneak + right-click** the port to open
+the port screen. With classic controls (Pipster 1.3.0 and older, or 1.4.1 on servers with the option
+`wrenchClassicControls`), a plain right-click opens the screen instead; there, click the mode button until it says
+**Extract**. All classic controls are listed in
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-pipster-130-and-older-or-server-option).
 
 The screen always describes directions as seen from the network:
 

@@ -3,9 +3,10 @@
 ### My pipe is connected, but nothing moves.
 
 New ports start in **Insert** mode (network → block). At least one port must be set to
-**Extract** or **Both** so resources can enter the network. Open the port with the Conduit
-Wrench; the status line tells you what is missing ("Source empty", "No targets", "Filter
-blocks", ...).
+**Extract** or **Both** so resources can enter the network: right-click the port with the Conduit
+Wrench to switch the mode. Sneak + right-click opens the port screen; its status line tells you what
+is missing ("Source empty", "No targets", "Filter blocks", ...). With classic controls (Pipster 1.3.0 and older, or
+the server option `wrenchClassicControls`) a plain right-click opens the port screen; set the mode there.
 
 ### My generator on Fabric does not fill the cable.
 
@@ -78,11 +79,47 @@ The machine has no storage of its own on that side (AE2 Export Bus, Create funne
 pipe side with the Conduit Wrench and set it to **Accept**, see
 [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#accept-port-new-in-110).
 
+### Right-click with the wrench no longer opens the port screen.
+
+Since 1.4.1 a right-click on a port switches its mode. **Sneak + right-click** opens the port screen,
+**left-click** disconnects an arm. A server can bring back the controls of 1.3.0 with
+`wrenchClassicControls=true`, see [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-pipster-130-and-older-or-server-option).
+
+### My left-click with the wrench does not break the pipe.
+
+On purpose since 1.4.1: left-click disconnects or reconnects an arm; with classic controls it does nothing. To
+remove a pipe, sneak + right-click its centre with the wrench, or break it without the wrench. (In 1.3.0 and older a
+left-click with the wrench broke the pipe like any item.)
+
+### My brewing stand does not take the ingredient from the pipe.
+
+A brewing stand takes ingredients only from the top. Open the port screen and set the "Face" button to
+"Face: top" (since 1.4.1), see
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#face-of-the-target-block-new-in-140).
+
+### My pipe does not take the ingredients out of my crafter.
+
+Since 1.4.1 that is on purpose: Pipster never empties a crafter's crafting grid. The crafter has no output slot; it
+pushes the result out of its front when it crafts. Put a port in Extract or Both at the crafter's **front** to
+collect the result. See [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#crafters-new-in-141). A
+datapack can change this (block tag `#pipster:no_extract`).
+
+### Can a port put one thing in and take another thing out?
+
+Yes, since 1.4.1: set the port to **Both** and switch the filter button to "Filter: in" / "Filter: out", see
+[Filter and Rule Cards](Filter-and-Rule-Cards#separate-filters-for-insert-and-extract).
+
+### My oxygen (or steam) from another mod moves in gas pipes now, not in fluid pipes.
+
+Since 1.4.1 gaseous fluids of Ad Astra, Modern Industrialization and Tech Reborn are in `#pipster:gaseous`. Use
+gas pipes for them. A datapack can replace the tag with an empty list to restore the old behaviour, see
+[Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-140).
+
 ### Does Pipster work with mod X?
 
 If mod X offers the standard item, fluid or energy interfaces of your loader, very likely yes.
-Jade, CC: Tweaked, Open Parties and Claims, FTB Chunks, FTB Teams and permission mods have extra
-support built in. Please report problems with other mods.
+Jade, WTHIT, JEI, REI, CC: Tweaked, Open Parties and Claims, FTB Chunks, Flan, FTB Teams and permission mods have
+extra support built in. Please report problems with other mods.
 
 ### How do I tell the pipes and tiers apart?
 
@@ -96,7 +133,7 @@ only) redstone red. See [Pipes and Tiers](Pipes-and-Tiers#how-to-recognise-a-pip
 No, on purpose. Since 1.3.0 there is one file per Minecraft version and loader, for 1.21.1, 1.21.11,
 26.1.2, 26.2 and 26.3. See [Supported Versions](Supported-Versions).
 
-### My Minecraft version has no 1.3.0 file.
+### My Minecraft version has no 1.4.1 file.
 
 Use Pipster 1.2.0; it stays available for 1.21.1 to 26.3 and keeps working. Builds for further
 versions only come back if enough players ask for them in the
