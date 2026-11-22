@@ -1,5 +1,7 @@
 # Overcharge: the Energy Pulse Amplifier
 
+<!-- Generated from docs/guide/en_us/amplifier/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
 *New in Pipster 1.1.0 "Overcharge".*
 
 The **Energy Pulse Amplifier** is a buffered pulse source. It takes energy evenly, stores it at **90 % efficiency**
@@ -14,7 +16,7 @@ is only possible while the store lasts.
 |---|---|
 | Energy Pulse Amplifier | the controller: input, store, output, screen |
 | Capacitor Bank | storage module: more capacity and more pulse power for the amplifier it belongs to; stores nothing itself |
-| Pulse Coil | crafting part (see [Recipes](Recipes#overcharge-110)) |
+| Pulse Coil | crafting part (see [Recipes](Recipes)) |
 
 ## Placing and sides
 
@@ -95,5 +97,5 @@ from a full store lasts about 1.6 s without banks and about 7 s with 8 banks (lo
 ## With other mods
 
 * Any energy cable or machine with the normal energy interface can feed the inputs and take from the front.
-* [Jade or WTHIT](Resources-and-Compatibility#jade-and-wthit) shows charge and status; [CC: Tweaked](Resources-and-Compatibility#cc-tweaked)
+* [Jade or WTHIT](Resources-and-Compatibility#built-in-integrations) shows charge and status; [CC: Tweaked](Resources-and-Compatibility#built-in-integrations)
   has `getAmplifier()` (stored, capacity, mode, status, input, output).

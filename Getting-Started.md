@@ -1,7 +1,32 @@
 # Getting Started
 
+<!-- Generated from docs/guide/en_us/getting_started/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
 This page moves items from one chest to another. The same steps work for fluids (fluid pipes
 between tanks or cauldrons), gas and energy.
+
+## This guide (new in 1.5.0)
+
+This guide is part of Pipster. Open it in one of these ways:
+
+- Press the **guide key** (default **Z**, in the controls under "Pipster"; on some keyboard layouts the key has another
+  name). While you look at a Pipster block, it opens that block's page.
+- Right-click with the **Pipster Guide** item. On a Pipster block it opens that block's page.
+- The **?** button in the screens of ports, tesseracts and the pulse amplifier opens the matching page.
+
+Every player gets the guide item once, the first time they join a world (servers can switch this off with
+`giveGuideOnFirstJoin`). You can also craft it: a book and a Copper Item Pipe.
+
+*Recipe: see JEI, REI or EMI.* ([Pipster Guide](Recipes))
+
+### Reading
+- The side bar lists the areas; click an area to open or close it.
+- **Ctrl+F** searches all pages. Case and accents do not matter.
+- The star next to a page title keeps it in your **favourites** at the end of the side bar.
+- The arrows (or Backspace and the side buttons of the mouse) go back and forward.
+- Numbers such as throughput and server defaults come from the mod itself, so they fit your version.
+
+Resource packs can replace the pages (`assets/pipster/guide/<language>/`).
 
 ## 1. Craft the basics
 
@@ -37,7 +62,7 @@ To change more settings (filters, priority, redstone ...), **sneak + right-click
 the port screen. With classic controls (Pipster 1.3.0 and older, or 1.4.1 on servers with the option
 `wrenchClassicControls`), a plain right-click opens the screen instead; there, click the mode button until it says
 **Extract**. All classic controls are listed in
-[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-pipster-130-and-older-or-server-option).
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#the-conduit-wrench).
 
 The screen always describes directions as seen from the network:
 
@@ -55,6 +80,7 @@ The screen always describes directions as seen from the network:
 * Upgrade the line with a **Reinforcement Upgrade Bolt**: right-click a Copper pipe with it, see
   [Pipes and Tiers](Pipes-and-Tiers).
 * Send items somewhere far away with a [Tesseract](Tesseracts).
+* Ready-made builds with every setting explained: [Examples](Examples).
 
 ## Things that are good to know
 

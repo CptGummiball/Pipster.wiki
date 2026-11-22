@@ -191,6 +191,32 @@ Ingredients: Netherite Ingot ×4, Quantum Core ×4, Nether Star
 
 Shapeless: Singularity Core
 
+## Guide, analyzer and Cargo Loader (1.5.0)
+
+### Pipster Guide ×1
+
+![Crafting recipe: Pipster Guide ×1](images/recipes/guide.png)
+
+Shapeless: Book, Copper Item Pipe
+
+### Network Analyzer ×1
+
+![Crafting recipe: Network Analyzer ×1](images/recipes/network_analyzer.png)
+
+Shapeless: Conduit Wrench, Comparator, Glass Pane
+
+### Cargo Loader ×1
+
+![Crafting recipe: Cargo Loader ×1](images/recipes/cargo_loader.png)
+
+Ingredients: Iron Ingot ×6, Rail, Hopper, Copper Item Pipe
+
+## Coloured pipes (1.5.0)
+
+1 to 8 pipes or cables of one kind and tier plus 1 dye, anywhere in the crafting grid, give the same number
+of pipes in that colour. Pipes with buffered contents do not fit. A water cauldron washes the colour off
+pipe items. In the world, right-click a pipe with a dye (see [Pipes and Tiers](Pipes-and-Tiers)).
+
 ## Tier upgrades by crafting
 
 8 pipes of one tier around the core of the next tier give 8 pipes of the next tier.

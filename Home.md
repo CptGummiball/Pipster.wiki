@@ -5,11 +5,15 @@ Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, 
 **Fabric** and **NeoForge**. Pipster is part of the QuantaNetwork (Pipster, QuantaVolt, QuantaWorks,
 QuantaRift) and needs none of the other mods.
 
-> Current version: **1.4.1** for Minecraft 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3 (new: quicker
-> [wrench controls](Ports-and-the-Conduit-Wrench#the-conduit-wrench), separate filters for insert and extract, a
-> choice of the target block's face, pasting a profile also installs cards from your inventory). For other
-> Minecraft versions, Pipster 1.2.0 stays available (see [Supported Versions](Supported-Versions)). Optional support
-> for Jade, WTHIT, JEI, REI, CC: Tweaked, claim mods (including Flan), team mods and permission mods is built in,
+> Current version: **1.5.0** for Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3 (new: an in-game guide on
+> key Z, the [Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150) with network warnings, a
+> test run for ports ([Troubleshooting](Troubleshooting)), quantity rules ([Filter and Rule Cards](Filter-and-Rule-Cards)),
+> the [Cargo Loader](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150) for minecarts and chest boats,
+> [coloured pipes](Pipes-and-Tiers#coloured-pipes-new-in-150), crafters filled only with complete sets, a comparator
+> signal, a [settings screen](Configuration), new 3D models, Portuguese (Brazil) and Spanish; ports on "Both" no
+> longer pass items back and forth). For Minecraft 1.21.2 to 1.21.10, Pipster 1.2.0 stays available (see
+> [Supported Versions](Supported-Versions)). Optional support
+> for Jade, WTHIT, The One Probe, JEI, REI, EMI, Mod Menu, CC: Tweaked, claim mods (including Flan), team mods and permission mods is built in,
 > see [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
 ## Start here
@@ -20,6 +24,8 @@ QuantaRift) and needs none of the other mods.
 * [Filter and Rule Cards](Filter-and-Rule-Cards): what each card can do
 * [Tesseracts](Tesseracts): channels, access control, dimensions
 * [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier): store energy, release it in pulses
+* [Examples](Examples): automatic storage, brewing stand, crafter chain, energy backup, tesseract network
+* [Troubleshooting](Troubleshooting): why a pipe moves nothing, step by step
 * [Recipes](Recipes): all crafting recipes
 
 ## Reference

@@ -5,14 +5,30 @@
 New ports start in **Insert** mode (network → block). At least one port must be set to
 **Extract** or **Both** so resources can enter the network: right-click the port with the Conduit
 Wrench to switch the mode. Sneak + right-click opens the port screen; its status line tells you what
-is missing ("Source empty", "No targets", "Filter blocks", ...). With classic controls (Pipster 1.3.0 and older, or
-the server option `wrenchClassicControls`) a plain right-click opens the port screen; set the mode there.
+is missing ("Source empty", "No targets", "Filter blocks", ...). Since 1.5.0 a click on that status line starts a
+**test run**: the port plays its next transfer through without moving anything and says exactly where it stops. The
+[Troubleshooting](Troubleshooting) page goes through every cause step by step. With classic controls (Pipster 1.3.0
+and older, or the server option `wrenchClassicControls`) a plain right-click opens the port screen; set the mode
+there.
 
 ### My generator on Fabric does not fill the cable.
 
 Set the cable's port at the generator to **Extract** or **Both**. Since 1.1.0 such a port also pulls energy
 actively (config `fabricEnergyPull`), so even generators that push to the wrong side or not at all work. New ports
 next to a block that only gives start in Extract on their own.
+
+### Where is the bottleneck in my network?
+
+Hold the **Network Analyzer** (1.5.0; Conduit Wrench + comparator + glass pane). Every pipe of the network you look
+at shows a dot: grey (idle), green, yellow, red (full). A red Copper pipe in a Quantum line is your bottleneck.
+Right-click for a report; sneak + right-click to get a chat warning when a pipe of that network stays full. See
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150).
+
+### Can pipes load and unload minecarts?
+
+Yes, since 1.5.0 with the **Cargo Loader**: put it under the rail (or under water for chest boats) and connect pipes
+to it like to a chest. It serves the chest minecart, hopper minecart or chest boat right above it. See
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150).
 
 ### Why is my Quantum line so slow?
 
@@ -130,12 +146,13 @@ only) redstone red. See [Pipes and Tiers](Pipes-and-Tiers#how-to-recognise-a-pip
 
 ### Is there a single jar for all versions?
 
-No, on purpose. Since 1.3.0 there is one file per Minecraft version and loader, for 1.21.1, 1.21.11,
-26.1.2, 26.2 and 26.3. See [Supported Versions](Supported-Versions).
+No, on purpose. Since 1.3.0 there is one file per Minecraft version and loader, for 1.21.1, 1.21.11, 26.2 and
+26.3. The only exception (since 1.5.0) is one file per loader for 26.1, 26.1.1 and 26.1.2: these three versions are
+the same for Pipster, and the file was tested unchanged on each of them. See [Supported Versions](Supported-Versions).
 
-### My Minecraft version has no 1.4.1 file.
+### My Minecraft version has no 1.5.0 file.
 
-Use Pipster 1.2.0; it stays available for 1.21.1 to 26.3 and keeps working. Builds for further
+Use Pipster 1.2.0 (Minecraft 1.21.2 to 1.21.10); it stays available for 1.21.1 to 26.3 and keeps working. Builds for further
 versions only come back if enough players ask for them in the
 [issue tracker](https://github.com/CptGummiball/Pipster/issues).
 

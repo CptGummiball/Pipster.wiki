@@ -1,5 +1,7 @@
 # Filter and Rule Cards
 
+<!-- Generated from docs/guide/en_us/filters/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
 Pipster has no filter block. Instead, every port has two card slots: one for a **filter card**
 and one for a **Rule Card**. The card unlocks features; the rules themselves are saved in the
 port.
@@ -41,9 +43,9 @@ or an id into the text field, and pick an entry from the list that opens above i
 
 Item pipes keep the plain text field; set item rules by clicking with the item.
 
-### Drag from JEI or REI (1.4.1)
+### Drag from JEI, REI or EMI (1.4.1, EMI 1.5.0)
 
-With [JEI](https://modrinth.com/mod/jei) or [REI](https://modrinth.com/mod/rei) installed, drag an entry from the
+With [JEI](https://modrinth.com/mod/jei), [REI](https://modrinth.com/mod/rei) or (Minecraft 1.21.1 only) [EMI](https://modrinth.com/mod/emi) installed, drag an entry from the
 recipe viewer onto a rule slot of the port screen to set it as the pattern:
 
 * Item pipes take items; fluid pipes take normal fluids; gas pipes take gaseous fluids (fluids in
@@ -83,7 +85,7 @@ takes only ingots out.
   out of the block, "fill the target up to N" when it puts into the block.
 * In the modes Insert and Extract the port has one filter, as before. If you switch a port with separate filters
   to another mode, the in list is the one that counts.
-* [Jade and WTHIT](Resources-and-Compatibility#jade-and-wthit) show "separate in/out filters" on such a port.
+* [Jade and WTHIT](Resources-and-Compatibility#built-in-integrations) show "separate in/out filters" on such a port.
 * Separate filters are copied with a profile.
 
 ## How rules are evaluated
@@ -99,6 +101,14 @@ takes only ingots out.
 
 * **Keep N in the source**: never take the source below N of this resource.
 * **Fill the target up to N**: stop delivering once the target holds N.
+* **Refill** (new in 1.5.0): once the target falls below a low mark, fill it up to N, then wait until it
+  falls below the low mark again. Type both numbers into the text field, for example `16-64` (below 16
+  refill up to 64), then press **Qty** until the rule shows a yellow number. A single number sets N; the low
+  mark is then a quarter of N. Machines get fewer, larger deliveries instead of one item at a time.
+
+Click **Qty** to switch the selected rule through the modes; the number comes from the text field. The number
+on the rule is red for "keep in the source", green for "fill up to" and yellow for "refill". The tooltip of
+the rule spells it out.
 
 Quantity rules need blocks that report their contents reliably. If a block cannot, the port
 shows "Quantity rule unavailable for this machine" and the rule blocks instead of guessing.
@@ -109,6 +119,12 @@ The Rule Card unlocks:
 
 * **Port limit**: a maximum rate per tick for this port, below the tier rate.
 * **Reserve** (energy ports): energy that always stays in the source.
+* **Minimum amount** (new in 1.5.0): a port that takes things out starts only when its source can give at
+  least this much of one resource, then moves that much in the normal way before it checks again. Use it to
+  avoid many tiny transfers, for example to move ores only in batches of 32. It never makes anything faster:
+  a Copper pipe still carries 2 items per tick, the batch just takes several ticks. Click the number between
+  **-** and **+** to switch them between the limit and the minimum amount (shown as `≥32`). While the
+  source has less, the port shows "Waiting: the source has less than the minimum amount".
 
 Energy has no filter card rules (there is nothing to tell apart). Use the Rule Card instead.
 

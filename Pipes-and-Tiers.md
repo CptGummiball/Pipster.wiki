@@ -1,5 +1,11 @@
 # Pipes and Tiers
 
+<!-- Generated from docs/guide/en_us/pipes/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
+Pipster has four kinds of pipes: item pipes, fluid pipes, gas pipes and energy cables. Each kind comes in tiers
+that differ in throughput. The pages of this area explain the kinds, how to recognise a pipe, the tiers, upgrading,
+colours and what happens when you break a pipe.
+
 ## The four kinds
 
 | Kind | Moves | Connects to |
@@ -100,6 +106,37 @@ The pipe keeps its connections, port settings, cards and buffered content.
 **By crafting.** 8 pipes of one tier around the next tier's core item give 8 pipes of the next
 tier (see [Recipes](Recipes)). Pipes that still carry buffered content or block data do **not**
 fit into these recipes, so crafting never deletes resources.
+
+## Coloured pipes (new in 1.5.0)
+
+Colours keep neighbouring networks apart. Two pipes of **different colours never connect**. An uncoloured pipe
+connects to everything, so colouring one pipe in an uncoloured network splits nothing. Colours work for all four
+kinds. You see the colour on the couplings between pipes (cables: on the insulation rings); an uncoloured pipe looks
+as before.
+
+### Colouring in the world
+- **Right-click** a pipe with a **dye**: this pipe takes the colour (one dye, free in creative).
+- **Sneak + right-click** with a dye: the **whole run** takes the colour in one step. The run is every pipe of the
+  same kind and the same colour as the clicked one that is connected pipe to pipe (not through tesseracts).
+- The whole run costs **one dye per started 8 pipes**. The message tells you how many pipes and how much dye.
+- **Water bucket** or **sponge**: removes the colour (sneak: of the whole run). Nothing is used up.
+- A run changes **all at once or not at all**: nothing happens when it has more than 1,024
+  pipes (server option `dyeNetworkLimit`), reaches into an area that is not loaded, contains a pipe in someone
+  else's claim, or you lack dye.
+
+### Coloured pipe items
+- **Crafting**: 1 to 8 pipes of the same kind and tier and one dye, in any arrangement, give the same number of pipes
+  in that colour. Pipes that still hold resources cannot be coloured.
+- A coloured pipe item places a coloured pipe; **breaking** a coloured pipe gives it back with its colour.
+- A **water cauldron** washes the colour off a stack of pipes (one water level).
+- The **upgrade bolt** keeps the colour. The upgrade recipe keeps it when all pipes put in have the same colour;
+  mixed colours give uncoloured pipes.
+
+> [!TIP] New line next to an old one
+> Craft the pipes in a colour first: they never grow together with the line next to them.
+
+Tesseracts have no colour: a channel joins networks of any colour. Jade, WTHIT and The One Probe show the colour of
+a pipe.
 
 ## Breaking pipes
 

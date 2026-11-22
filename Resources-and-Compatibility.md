@@ -1,5 +1,7 @@
 # Resources and Compatibility
 
+<!-- Generated from docs/guide/en_us/compatibility/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
 Pipster does not need any other content mod. It connects to other mods only through the
 standard transfer interfaces of each loader. Any block that offers these interfaces on a side
 can be connected to a matching pipe.
@@ -88,13 +90,29 @@ others see "channel without access". The server decides what is sent.
 **WTHIT** (since 1.4.1) shows the same information as Jade, with the same access rule. Jade and
 WTHIT are both optional; use either one.
 
-### JEI and REI (1.4.1)
+### The One Probe (1.5.0)
+
+The probe shows the same as Jade and WTHIT (ports, tesseract channels with the same access rule, the amplifier,
+the comparator signal and the colour of a pipe). All versions except Minecraft 1.21.11 on Fabric, where The One Probe
+has no build. On Fabric, The One Probe needs Forge Config API Port.
+
+### Settings screen and Mod Menu (1.5.0)
+
+Pipster's settings (`config/pipster-server.properties`) can be edited in the game: on Fabric through **Mod Menu**
+(optional), on NeoForge through the mod list. In single player most settings apply at once; settings marked with *
+apply from the next world start. Opened to LAN the screen only shows the values; on a server it is locked, and
+operators with `pipster.admin` reload the file with `/pipster config reload`.
+
+### JEI and REI (1.4.1), EMI (1.5.0)
+
+**EMI** (Minecraft 1.21.1, the only version EMI exists for) works like JEI and REI below.
+
 
 Drag an item (item pipes) or a fluid (fluid and gas pipes) from the recipe viewer onto a rule slot
 of the port screen to set it as the filter pattern. Only the id is sent; the server checks the open
 port, your rights and that the id fits the pipe. No item is ever created. Item components are not
 taken over; click with the item in your hand for that. Details:
-[Filter and Rule Cards](Filter-and-Rule-Cards#drag-from-jei-or-rei-140).
+[Filter and Rule Cards](Filter-and-Rule-Cards).
 
 ### CC: Tweaked
 
@@ -105,6 +123,9 @@ set the port's redstone button to **Comp.** (computer). Only then may the comput
 port on and off (`setPortEnabled`) or change its mode (`setPortMode`); the port shows "Switched
 off by a computer" while it is off. Channel names are never available to computers, and computers
 cannot pick channels. The redstone option "Comp." only appears when CC: Tweaked is installed.
+Since 1.5.0 `getNetworkWarnings()` reads the warning state of a network that is watched with the
+[Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150): highest load, how long a pipe has been full, quarantined ports and the
+last warning.
 All methods: [API for mod developers](https://github.com/CptGummiball/Pipster/blob/main/api/README.md#cc-tweaked).
 
 ### Claims: Open Parties and Claims, FTB Chunks, Flan
@@ -168,15 +189,13 @@ pipe (with buffered content and a filter card) and a tesseract (with a channel b
 
 Nothing had to change in Pipster for this. Carry On also starts together with Pipster in the partner runs.
 
-
-
 ## What can go wrong with other mods
 
 * **Fabric energy.** Since 1.1.0, Extract and Both ports actively pull energy, like on NeoForge (config
   `fabricEnergyPull`). Generators that push to the wrong side or not at all (several Oritech generators, for
   example) work this way. An Extract port next to a battery drains it, as it always did on NeoForge.
 * **Blocks that push but have no storage** (AE2 Export Bus, Create funnels, Oritech item and fluid pipes): set the
-  pipe side to **Accept**, see [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#accept-port-new-in-110).
+  pipe side to **Accept**, see [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#port-settings).
 * **Partner blocks that do not undo a cancelled transfer** are detected and quarantined until the port is
   reconfigured, so they cannot duplicate or lose anything through Pipster.
 * **Quarantine.** If a block reports impossible numbers (for example, it claims to accept more
@@ -210,8 +229,15 @@ Nothing had to change in Pipster for this. Carry On also starts together with Pi
 * **Powah!:** reactor parts are in `#pipster:energy_no_insert`, so ports never push energy back into the reactor.
 * **Immersive Machinery:** has only vehicles, no blocks with storage; use a hopper or chest as a bridge.
 * **Tech Reborn:** energy storage and tanks were in the automated round trips; its storage units were not.
+* **Item Collectors:** point the collector at a pipe and set that side to **Accept**. On NeoForge 1.21.1 the
+  collector names no side; it then reaches the pipe only if the pipe has exactly one Accept port.
+* **Modern Industrialization:** items and fluids work as usual. Its machines only give energy away; for energy in both
+  directions set `bidirectionalEnergyCompat=true` in its startup config (by default 1 EU = 10 FE).
+* **Industrial Foregoing:** a machine face set to "None" in the machine screen offers nothing to pipes.
+* **Chiseled bookshelf:** works like any container: books go in one per slot and come out again.
+* **Minecarts and chest boats:** use a [Cargo Loader](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150).
 * **Brewing stands and other blocks with sided slots:** choose the face the port uses, see
-  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#face-of-the-target-block-new-in-140).
+  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench).
 
 ## Tested
 

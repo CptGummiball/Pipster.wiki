@@ -1,5 +1,7 @@
 # Tesseracts
 
+<!-- Generated from docs/guide/en_us/tesseracts/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+
 A tesseract sends resources through a **channel** to other tesseracts on the same channel, over
 any distance and without pipes in between.
 
@@ -25,7 +27,7 @@ Right-click a tesseract to open the channel screen.
 * A player can own up to 128 channels.
 * **Teams:** with FTB Teams or Open Parties and Claims installed, players of one team or party
   share their channels as if each of them owned them, also channels created before someone
-  joined. See [Resources and Compatibility](Resources-and-Compatibility#teams-ftb-teams-open-parties-and-claims-parties).
+  joined. See [Resources and Compatibility](Resources-and-Compatibility#built-in-integrations).
 
 If someone loses access to a channel (visibility changed, invitation removed), their tesseract
 stays bound but goes **offline** ("Access revoked: offline"). Nothing is deleted.

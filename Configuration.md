@@ -4,6 +4,14 @@ Server settings live in `config/pipster-server.properties` in the server directo
 singleplayer world, the integrated server uses the game directory's `config` folder. The file is
 created with the defaults on the first start. Clients never receive this file.
 
+Since 1.5.0 the settings can also be edited **in the game**: on Fabric through Mod Menu (optional), on NeoForge
+through the mod list ("Config"). In the main menu the screen edits the file of the game folder. In single player
+(not opened to LAN), saving applies most settings at once; settings marked with * (network limits and the pulse
+amplifier) apply from the next world start. Opened to LAN the screen only shows the values; connected to a server it is
+locked. Operators with the permission `pipster.admin` reload the file of a running server with
+`/pipster config reload`: the settings that apply at once take effect, the command says how many others wait for the
+next start.
+
 The defaults are starting values. They are safe for most servers, but they are not performance
 promises. Measure before and after you change them.
 
@@ -23,6 +31,11 @@ promises. Measure before and after you change them.
 | `acceptForeignPush` | true | true/false | Whether Extract/Both ports accept items, fluids and gas that other blocks push in (e.g. machines with auto-output). Energy pushes are always accepted. |
 | `fabricEnergyPull` | true | true/false | Fabric only (1.1.0): Extract/Both energy ports actively pull energy. `false` = only accept pushes, as in 1.0.0. |
 | `wrenchClassicControls` | false | true/false | 1.4.1: `true` restores the wrench controls of 1.3.0 (right-click opens the port screen, sneak + right-click disconnects an arm, left-click does nothing). `false` = right-click switches the port mode, sneak + right-click opens the port screen, left-click disconnects or reconnects an arm, sneak + left-click pastes the copy profile. See [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-server-option). |
+| `dyeNetworkLimit` | 1024 | 1 – 65,536 | 1.5.0: sneak + right-click with a dye recolours a whole run of pipes up to this many; larger runs stay as they are. See [Pipes and Tiers](Pipes-and-Tiers#coloured-pipes-new-in-150). |
+| `giveGuideOnFirstJoin` | true | true/false | 1.5.0: every player gets the Pipster Guide item once, the first time they join the world (stored per world). |
+| `networkWarnings` | 1 | 0 – 2 | 1.5.0: chat warnings for networks watched with the Network Analyzer (sneak + right-click a pipe). 0 = off, 1 = the owners of the watched pipes, 2 = owners and operators. See [Troubleshooting](Troubleshooting). |
+| `networkWarningSeconds` | 60 | 10 – 3,600 | 1.5.0: a watched network warns when one of its pipes stays at 95 % or more for this many seconds. |
+| `networkWarningCooldown` | 600 | 10 – 86,400 | 1.5.0: at most one warning per network in this many seconds. |
 | `lateHandlerRecheckTicks` | 100 | 0 – 72,000 | Fabric: how often a pipe side without a port next to a block re-checks whether the block now offers storage (0 = never). NeoForge is told by the loader. |
 | `handlerRefreshTicks` | 200 | 0 – 72,000 | NeoForge: ports look up their neighbour's handler again after this many ticks, for blocks that never report changes (0 = never). |
 
@@ -61,8 +74,12 @@ tick. Nothing is lost.
 * Block tag `#pipster:insert_one_by_one` (1.4.1): items go into these blocks one at a time, so a block that decides
   per item which slot it fills sees every single item, like from a hopper. Default content: the crafter (it fills
   its grid evenly only item by item).
+* Block tag `#pipster:complete_sets` (1.5.0): ports at these blocks can switch to "complete sets only" (items are
+  collected and put in only as a whole set, one per slot). Default content: the crafter. See
+  [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#port-settings).
 * Block tag `#pipster:extract_warning` (1.1.0): Extract ports at these blocks show a warning that they may pull
   storage media out. Default content: AE2 ME Drive, ME Chest, IO Port, Mekanism QIO Drive Array.
-* All recipes can be replaced with a datapack. Upgrade recipes use the recipe type
+* All recipes can be replaced with a datapack. Colouring pipes in the crafting grid uses the special recipe type
+  `pipster:pipe_dyeing` (1.5.0); remove `data/pipster/recipe/pipe_dyeing.json` to switch it off. Upgrade recipes use the recipe type
   `pipster:empty_contents_shaped`, which works like a normal shaped recipe but refuses pipes that
   still carry content.

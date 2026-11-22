@@ -7,6 +7,8 @@
 * [Filter and Rule Cards](Filter-and-Rule-Cards)
 * [Tesseracts](Tesseracts)
 * [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier)
+* [Examples](Examples)
+* [Troubleshooting](Troubleshooting)
 * [Recipes](Recipes)
 
 **Reference**
