@@ -120,7 +120,7 @@ On 26.3 the counter shows 80 energy transfers per tick for the same 40 cable lin
 
 ¹ **Measured while another project was being built on the same computer.** From 18:18 on (local time) builds of
 another mod ran on this machine during the night run; compile work was visible at least during "10,000 pipes,
-100 active ports" and "mixed" on 26.3 Fabric and during "mixed" on 26.3 NeoForge. Decided to keep these
+100 active ports" and "mixed" on 26.3 Fabric and during "mixed" on 26.3 NeoForge. cptgummiball decided to keep these
 numbers with this note instead of measuring again. The three runs of these scenes agree with each other about as
 well as the runs of the other scenes, but an influence cannot be ruled out; for the same reason, compare 1.21.1 and
 26.3 with care.

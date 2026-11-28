@@ -150,7 +150,7 @@ No, on purpose. Since 1.3.0 there is one file per Minecraft version and loader, 
 26.3. The only exception (since 1.5.0) is one file per loader for 26.1, 26.1.1 and 26.1.2: these three versions are
 the same for Pipster, and the file was tested unchanged on each of them. See [Supported Versions](Supported-Versions).
 
-### My Minecraft version has no 1.5.0 file.
+### My Minecraft version has no 1.5.1 file.
 
 Use Pipster 1.2.0 (Minecraft 1.21.2 to 1.21.10); it stays available for 1.21.1 to 26.3 and keeps working. Builds for further
 versions only come back if enough players ask for them in the

@@ -1,6 +1,6 @@
 # Supported Versions
 
-Pipster 1.5.0 supports **Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3** on **Fabric** and
+Pipster 1.5.1 supports **Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3** on **Fabric** and
 **NeoForge**. There is one file per Minecraft version and loader, except that one file per loader covers 26.1,
 26.1.1 and 26.1.2 (new in 1.5.0). That file declares exactly this closed range and was tested unchanged on each of
 the three versions; no file claims an open range.
@@ -9,11 +9,11 @@ the three versions; no file claims an open range.
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21.1 | `pipster-1.5.0+mc1.21.1-fabric.jar` | `pipster-1.5.0+mc1.21.1-neoforge.jar` |
-| 1.21.11 | `pipster-1.5.0+mc1.21.11-fabric.jar` | `pipster-1.5.0+mc1.21.11-neoforge.jar` |
-| 26.1, 26.1.1, 26.1.2 | `pipster-1.5.0+mc26.1-26.1.2-fabric.jar` | `pipster-1.5.0+mc26.1-26.1.2-neoforge.jar` |
-| 26.2 | `pipster-1.5.0+mc26.2-fabric.jar` | `pipster-1.5.0+mc26.2-neoforge.jar` |
-| 26.3 | `pipster-1.5.0+mc26.3-fabric.jar` | `pipster-1.5.0+mc26.3-neoforge.jar` |
+| 1.21.1 | `pipster-1.5.1+mc1.21.1-fabric.jar` | `pipster-1.5.1+mc1.21.1-neoforge.jar` |
+| 1.21.11 | `pipster-1.5.1+mc1.21.11-fabric.jar` | `pipster-1.5.1+mc1.21.11-neoforge.jar` |
+| 26.1, 26.1.1, 26.1.2 | `pipster-1.5.1+mc26.1-26.1.2-fabric.jar` | `pipster-1.5.1+mc26.1-26.1.2-neoforge.jar` |
+| 26.2 | `pipster-1.5.1+mc26.2-fabric.jar` | `pipster-1.5.1+mc26.2-neoforge.jar` |
+| 26.3 | `pipster-1.5.1+mc26.3-fabric.jar` | `pipster-1.5.1+mc26.3-neoforge.jar` |
 
 ### Other Minecraft versions
 
@@ -33,7 +33,7 @@ A file is released only after this check, made with exactly the file from the ta
 3. started again together with each supported other mod that exists for that version (see
    [Integrations](#integrations)).
 
-@@WIKI_RELEASE_CHECK@@
+Release check of the ten 1.5.1 files: passed on 2026-11-25: each of the ten files on every Minecraft version it covers (dedicated server, client, all game tests) and with the partner mods of that version. 468 runs passed, none failed; 12 runs could not take place because Open Parties and Claims cannot start on a game-test server (it is checked on the dedicated server instead).
 
 Since 1.5.0 the partner runs also call the integrations: CC: Tweaked's peripheral methods, the Jade, WTHIT and
 The One Probe providers on a real pipe, Mod Menu's settings button, and the energy intake of Industrial Foregoing and
@@ -119,9 +119,10 @@ versions and blocks.
 
 ## Moving worlds between versions
 
+* **Updating Pipster from 1.5.0 to 1.5.1** needs no conversion; the save format is unchanged (upgrade test 1.5.0 → 1.5.1 passed on all seven Minecraft versions, Fabric and NeoForge, 14 of 14 runs, 2026-11-25).
 * **Updating Pipster from 1.4.1 to 1.5.0** needs no conversion. The save format only gains optional keys (complete
   sets switch, items collected for a set, pipe colour, quantity rules, watched networks; the Cargo Loader saves
-  nothing); pipes and ports without them behave as in 1.4.1 (@@UPGRADE_TEST@@).
+  nothing); pipes and ports without them behave as in 1.4.1 (upgrade test 1.4.1 → 1.5.0 passed on all ten files, both loaders; on Minecraft 26.1 and 26.1.1, which had no 1.3.0 or 1.4.1 file, 1.2.0 → 1.5.0 passed).
   One change: ports set to Both no longer pass items back to another Both block of the same or a lower priority, so
   existing Both setups fill by priority and then keep still.
 * **Updating Pipster from 1.3.0 to 1.4.1** needs no conversion. The save format only gains optional keys (chosen
@@ -134,7 +135,7 @@ versions and blocks.
   on the first refresh. This was tested with a world written by 1.2.0 on all five Minecraft versions, both loaders.
 * **Updating Pipster from 1.1.0 to 1.2.0** and **from 1.0.0 to 1.1.0** keeps everything as well (each tested with
   a world written by the older version).
-* If your Minecraft version has no 1.5.0 file, stay on Pipster 1.2.0.
+* If your Minecraft version has no 1.5.1 file, stay on Pipster 1.2.0.
 
 * Updating Minecraft (and using the matching Pipster file) keeps pipes, settings, buffers and
   channels. The save format is the same in all versions.

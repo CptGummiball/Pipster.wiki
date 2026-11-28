@@ -5,7 +5,7 @@ Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, 
 **Fabric** and **NeoForge**. Pipster is part of the QuantaNetwork (Pipster, QuantaVolt, QuantaWorks,
 QuantaRift) and needs none of the other mods.
 
-> Current version: **1.5.0** for Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3 (new: an in-game guide on
+> Current version: **1.5.1** (bugfix for 1.5.0) for Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3 (new: an in-game guide on
 > key Z, the [Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150) with network warnings, a
 > test run for ports ([Troubleshooting](Troubleshooting)), quantity rules ([Filter and Rule Cards](Filter-and-Rule-Cards)),
 > the [Cargo Loader](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150) for minecarts and chest boats,
