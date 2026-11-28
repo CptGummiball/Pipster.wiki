@@ -1,6 +1,6 @@
 # Troubleshooting
 
-<!-- Generated from docs/guide/en_us/troubleshooting/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/troubleshooting/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 **Why does my pipe move nothing?**
 
@@ -50,7 +50,7 @@ it out of a block and another port of the same network in **Insert** or **Both**
   [Rule Card](Filter-and-Rule-Cards#rule-card) minimum is not reached yet.
 - "Quantity rule unavailable for this machine": the block does not report its contents reliably.
 
-The report of the [Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150) lists filters that cannot work, under **Problems**.
+The report of the [Network Analyzer](Network-Analyzer) lists filters that cannot work, under **Problems**.
 
 ![An allowlist for diamonds at a chest of cobblestone: "Filter blocks"](images/troubleshooting-filter.jpg)
 
@@ -80,7 +80,7 @@ against the owner of the pipe. Ask the owner of the claim to trust you, see
 ## 7. It moves, but too slowly
 
 - "Budget exhausted": a pipe on the way is full this tick. The weakest pipe sets the pace: one Copper pipe in a
-  Quantum line limits the whole line. Hold the [Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150): a **red** dot marks a
+  Quantum line limits the whole line. Hold the [Network Analyzer](Network-Analyzer): a **red** dot marks a
   full pipe. Upgrade that pipe or lay a second line.
 - A port limit on a [Rule Card](Filter-and-Rule-Cards#rule-card) also slows the port down.
 - "Deferred (server work limit)": the server-wide work limit for this tick is reached. It continues next tick.

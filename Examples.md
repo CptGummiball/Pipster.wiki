@@ -1,6 +1,6 @@
 # Examples
 
-<!-- Generated from docs/guide/en_us/examples/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/examples/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 Five builds that show how the parts work together. Each one names the settings that matter; everything else can stay
 at its default. The pictures (in the wiki) come from a test world in Minecraft 1.21.1.

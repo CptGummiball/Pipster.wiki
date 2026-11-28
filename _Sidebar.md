@@ -4,6 +4,8 @@
 * [Getting Started](Getting-Started)
 * [Pipes and Tiers](Pipes-and-Tiers)
 * [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench)
+* [Network Analyzer](Network-Analyzer)
+* [Cargo Loader](Cargo-Loader)
 * [Filter and Rule Cards](Filter-and-Rule-Cards)
 * [Tesseracts](Tesseracts)
 * [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier)

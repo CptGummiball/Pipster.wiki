@@ -30,7 +30,7 @@ promises. Measure before and after you change them.
 | `quarantineTicks` | 1200 | 20 – 72,000 | How long a misbehaving foreign block is paused (1200 ticks = 1 minute). |
 | `acceptForeignPush` | true | true/false | Whether Extract/Both ports accept items, fluids and gas that other blocks push in (e.g. machines with auto-output). Energy pushes are always accepted. |
 | `fabricEnergyPull` | true | true/false | Fabric only (1.1.0): Extract/Both energy ports actively pull energy. `false` = only accept pushes, as in 1.0.0. |
-| `wrenchClassicControls` | false | true/false | 1.4.1: `true` restores the wrench controls of 1.3.0 (right-click opens the port screen, sneak + right-click disconnects an arm, left-click does nothing). `false` = right-click switches the port mode, sneak + right-click opens the port screen, left-click disconnects or reconnects an arm, sneak + left-click pastes the copy profile. See [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-server-option). |
+| `wrenchClassicControls` | false | true/false | 1.4.1: `true` restores the wrench controls of 1.3.0 (right-click opens the port screen, sneak + right-click disconnects an arm, left-click does nothing). `false` = right-click switches the port mode, sneak + right-click opens the port screen, left-click disconnects or reconnects an arm, sneak + left-click pastes the copy profile. See [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#classic-controls-pipster-130-and-older-or-server-option). |
 | `dyeNetworkLimit` | 1024 | 1 – 65,536 | 1.5.0: sneak + right-click with a dye recolours a whole run of pipes up to this many; larger runs stay as they are. See [Pipes and Tiers](Pipes-and-Tiers#coloured-pipes-new-in-150). |
 | `giveGuideOnFirstJoin` | true | true/false | 1.5.0: every player gets the Pipster Guide item once, the first time they join the world (stored per world). |
 | `networkWarnings` | 1 | 0 – 2 | 1.5.0: chat warnings for networks watched with the Network Analyzer (sneak + right-click a pipe). 0 = off, 1 = the owners of the watched pipes, 2 = owners and operators. See [Troubleshooting](Troubleshooting). |
@@ -62,7 +62,7 @@ tick. Nothing is lost.
 ## Datapack options
 
 * Fluid tag `#pipster:gaseous`: fluids in this tag travel in gas pipes, see
-  [Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-140). Default content
+  [Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-141). Default content
   since 1.4.1: optional entries for gaseous fluids of Ad Astra, Modern Industrialization and Tech Reborn (they load
   without these mods). A datapack with `"replace": true` and an empty list restores the empty tag of 1.3.0.
 * Block tag `#pipster:energy_no_insert` (1.1.0): ports never push energy into these blocks. Default content: the

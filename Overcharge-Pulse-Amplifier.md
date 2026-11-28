@@ -1,6 +1,6 @@
 # Overcharge: the Energy Pulse Amplifier
 
-<!-- Generated from docs/guide/en_us/amplifier/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/amplifier/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 *New in Pipster 1.1.0 "Overcharge".*
 

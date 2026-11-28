@@ -22,13 +22,13 @@ next to a block that only gives start in Extract on their own.
 Hold the **Network Analyzer** (1.5.0; Conduit Wrench + comparator + glass pane). Every pipe of the network you look
 at shows a dot: grey (idle), green, yellow, red (full). A red Copper pipe in a Quantum line is your bottleneck.
 Right-click for a report; sneak + right-click to get a chat warning when a pipe of that network stays full. See
-[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150).
+[Network Analyzer](Network-Analyzer).
 
 ### Can pipes load and unload minecarts?
 
 Yes, since 1.5.0 with the **Cargo Loader**: put it under the rail (or under water for chest boats) and connect pipes
 to it like to a chest. It serves the chest minecart, hopper minecart or chest boat right above it. See
-[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150).
+[Cargo Loader](Cargo-Loader).
 
 ### Why is my Quantum line so slow?
 
@@ -111,7 +111,7 @@ left-click with the wrench broke the pipe like any item.)
 
 A brewing stand takes ingredients only from the top. Open the port screen and set the "Face" button to
 "Face: top" (since 1.4.1), see
-[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#face-of-the-target-block-new-in-140).
+[Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench#face-of-the-target-block-new-in-141).
 
 ### My pipe does not take the ingredients out of my crafter.
 
@@ -129,7 +129,7 @@ Yes, since 1.4.1: set the port to **Both** and switch the filter button to "Filt
 
 Since 1.4.1 gaseous fluids of Ad Astra, Modern Industrialization and Tech Reborn are in `#pipster:gaseous`. Use
 gas pipes for them. A datapack can replace the tag with an empty list to restore the old behaviour, see
-[Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-140).
+[Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-141).
 
 ### Does Pipster work with mod X?
 

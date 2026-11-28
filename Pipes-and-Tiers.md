@@ -1,6 +1,6 @@
 # Pipes and Tiers
 
-<!-- Generated from docs/guide/en_us/pipes/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/pipes/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 Pipster has four kinds of pipes: item pipes, fluid pipes, gas pipes and energy cables. Each kind comes in tiers
 that differ in throughput. The pages of this area explain the kinds, how to recognise a pipe, the tiers, upgrading,

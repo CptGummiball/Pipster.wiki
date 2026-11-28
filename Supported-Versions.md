@@ -129,7 +129,7 @@ versions and blocks.
   face, separate out filter, card needs of a copy profile); ports without them behave as in 1.3.0 (upgrade test
   1.3.0 → 1.4.1 passed on all ten files). One change: fluids that are now in `#pipster:gaseous` (gases of Ad Astra, Modern
   Industrialization and Tech Reborn) become locked entries if they sit in the buffer of a fluid pipe. They are kept,
-  never lost; see [Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-140).
+  never lost; see [Resources and Compatibility](Resources-and-Compatibility#gaseous-fluids-of-other-mods-141).
 * **Updating Pipster from 1.2.0 to 1.3.0** keeps everything; no conversion is needed. The save format and the
   block state names did not change; 1.3.0 only changes how pipes look. Pipe sides at machines get their new flange
   on the first refresh. This was tested with a world written by 1.2.0 on all five Minecraft versions, both loaders.

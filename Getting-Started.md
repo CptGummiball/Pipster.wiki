@@ -1,6 +1,6 @@
 # Getting Started
 
-<!-- Generated from docs/guide/en_us/getting_started/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/getting_started/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 This page moves items from one chest to another. The same steps work for fluids (fluid pipes
 between tanks or cauldrons), gas and energy.

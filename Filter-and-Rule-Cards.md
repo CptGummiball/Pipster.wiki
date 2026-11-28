@@ -1,6 +1,6 @@
 # Filter and Rule Cards
 
-<!-- Generated from docs/guide/en_us/filters/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/filters/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 Pipster has no filter block. Instead, every port has two card slots: one for a **filter card**
 and one for a **Rule Card**. The card unlocks features; the rules themselves are saved in the
@@ -35,7 +35,7 @@ or an id into the text field, and pick an entry from the list that opens above i
   shows its type.
 * If two entries have the same name (for example "Oil" from two mods), each shows its mod in
   brackets.
-* Start with `#` to list the fluid tags of the pipe's type. "Everything from <mod>" sets a rule for
+* Start with `#` to list the fluid tags of the pipe's type. "Everything from `<mod>`" sets a rule for
   a whole mod. Tags and mods need an Advanced or Precision card, like the buttons below.
 * Use the arrow keys to move, Tab or Enter to pick, Esc to hide the list; the mouse works too.
   Enter without a selection sets exactly what you typed (`#…` as a tag, `mod:name` as an id).

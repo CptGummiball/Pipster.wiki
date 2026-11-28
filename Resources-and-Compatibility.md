@@ -1,6 +1,6 @@
 # Resources and Compatibility
 
-<!-- Generated from docs/guide/en_us/compatibility/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/compatibility/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 Pipster does not need any other content mod. It connects to other mods only through the
 standard transfer interfaces of each loader. Any block that offers these interfaces on a side
@@ -124,7 +124,7 @@ port on and off (`setPortEnabled`) or change its mode (`setPortMode`); the port 
 off by a computer" while it is off. Channel names are never available to computers, and computers
 cannot pick channels. The redstone option "Comp." only appears when CC: Tweaked is installed.
 Since 1.5.0 `getNetworkWarnings()` reads the warning state of a network that is watched with the
-[Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150): highest load, how long a pipe has been full, quarantined ports and the
+[Network Analyzer](Network-Analyzer): highest load, how long a pipe has been full, quarantined ports and the
 last warning.
 All methods: [API for mod developers](https://github.com/CptGummiball/Pipster/blob/main/api/README.md#cc-tweaked).
 
@@ -235,7 +235,7 @@ Nothing had to change in Pipster for this. Carry On also starts together with Pi
   directions set `bidirectionalEnergyCompat=true` in its startup config (by default 1 EU = 10 FE).
 * **Industrial Foregoing:** a machine face set to "None" in the machine screen offers nothing to pipes.
 * **Chiseled bookshelf:** works like any container: books go in one per slot and come out again.
-* **Minecarts and chest boats:** use a [Cargo Loader](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150).
+* **Minecarts and chest boats:** use a [Cargo Loader](Cargo-Loader).
 * **Brewing stands and other blocks with sided slots:** choose the face the port uses, see
   [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench).
 

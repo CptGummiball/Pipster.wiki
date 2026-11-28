@@ -1,14 +1,14 @@
 # Pipster Wiki
 
-Pipster adds readable pipes for **items, fluids, gas and energy** to Minecraft, with five tiers
-(plus a sixth for energy cables), filters right at the port, channel-based tesseracts and the Energy Pulse Amplifier. It runs on
-**Fabric** and **NeoForge**. Pipster is part of the QuantaNetwork (Pipster, QuantaVolt, QuantaWorks,
-QuantaRift) and needs none of the other mods.
+**Pipster — Smart Pipes. Smarter Automation.** Pipster adds smart pipes for **items, fluids, gas and energy** to
+Minecraft, with five tiers (plus a sixth for energy cables), filters right at the port, channel-based tesseracts,
+the Energy Pulse Amplifier and a Network Analyzer that shows where a network is stuck. It runs on **Fabric** and
+**NeoForge**. Pipster is part of the QuantaNetwork (Pipster and QNet) and needs none of the other mods.
 
 > Current version: **1.5.1** (bugfix for 1.5.0) for Minecraft 1.21.1, 1.21.11, 26.1 to 26.1.2, 26.2 and 26.3 (new: an in-game guide on
-> key Z, the [Network Analyzer](Ports-and-the-Conduit-Wrench#network-analyzer-new-in-150) with network warnings, a
+> key Z, the [Network Analyzer](Network-Analyzer) with network warnings, a
 > test run for ports ([Troubleshooting](Troubleshooting)), quantity rules ([Filter and Rule Cards](Filter-and-Rule-Cards)),
-> the [Cargo Loader](Ports-and-the-Conduit-Wrench#cargo-loader-new-in-150) for minecarts and chest boats,
+> the [Cargo Loader](Cargo-Loader) for minecarts and chest boats,
 > [coloured pipes](Pipes-and-Tiers#coloured-pipes-new-in-150), crafters filled only with complete sets, a comparator
 > signal, a [settings screen](Configuration), new 3D models, Portuguese (Brazil) and Spanish; ports on "Both" no
 > longer pass items back and forth). For Minecraft 1.21.2 to 1.21.10, Pipster 1.2.0 stays available (see
@@ -21,6 +21,8 @@ QuantaRift) and needs none of the other mods.
 * [Getting Started](Getting-Started): your first item pipe in five minutes
 * [Pipes and Tiers](Pipes-and-Tiers): the four pipe kinds, how to recognise them, tiers, throughput and upgrades
 * [Ports and the Conduit Wrench](Ports-and-the-Conduit-Wrench): wrench controls, modes, face, redstone, priority, distribution, profiles
+* [Network Analyzer](Network-Analyzer): see the load of every pipe, find bottlenecks and blocked ports, get warnings
+* [Cargo Loader](Cargo-Loader): fill and empty chest minecarts, hopper minecarts and chest boats with pipes
 * [Filter and Rule Cards](Filter-and-Rule-Cards): what each card can do
 * [Tesseracts](Tesseracts): channels, access control, dimensions
 * [Overcharge: Pulse Amplifier](Overcharge-Pulse-Amplifier): store energy, release it in pulses

@@ -20,6 +20,9 @@ Measured on 2026-11-22 with the 1.5.0 release jars on one machine: laptop with I
 mods, 8 GB heap; Minecraft 1.21.1 with Java 21, Minecraft 26.3 with Java 25. Every scene ran 3 times; the tables show
 the range over the 3 runs.
 
+Pipster 1.5.1 was not measured again: it only fixes the server freeze of 1.5.0 and changes nothing else in the
+transport (decision cptgummiball 2026-11-25). The numbers below are those of 1.5.0.
+
 **These numbers apply only to this machine and these scenes.** Other hardware, other mods, slow machines at the
 ends of pipes and very large bases change them. They are not a promise of 20 TPS.
 

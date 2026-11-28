@@ -1,6 +1,6 @@
 # Ports and the Conduit Wrench
 
-<!-- Generated from docs/guide/en_us/ports/ by tools/assetgen/guide.py --wiki (Pipster 1.5.0): edit the guide source, not this page. -->
+<!-- Generated from docs/guide/en_us/ports/ by tools/assetgen/guide.py --wiki (Pipster 1.5.1): edit the guide source, not this page. -->
 
 A **port** is the place where a pipe touches a block that can take or give resources. Ports
 appear on their own when you place a pipe next to such a block; you recognise them by the flange
@@ -206,37 +206,7 @@ Step by step through every reason: [Why does my pipe move nothing?](Troubleshoot
 
 ## Network Analyzer (new in 1.5.0)
 
-The **Network Analyzer** shows what a whole network is doing, not just one port.
-
-*Recipe: see JEI, REI or EMI.* ([Network Analyzer](Recipes))
-
-**In the hand:** look at a pipe. Every pipe of that network within 24 blocks shows a small coloured dot:
-
-- **grey**: nothing went through in the last 5 seconds,
-- **green**: below half of what this pipe can carry,
-- **yellow**: busy,
-- **red**: full (95 % or more): this pipe is a bottleneck.
-
-The line above the hotbar explains the pipe you look at, for example "T2 segment at 100 %: limits the T5 network", and
-names a port of that pipe that is not moving and why.
-
-**Right-click** opens the report (on a pipe it also picks that pipe's network):
-
-- **Overview:** what the network delivered per second, the busiest segment with its position, how many ports are moving,
-  waiting or blocked, and the five most loaded segments.
-- **Problems:** every port that is blocked (with the same reason as in the port screen) or set up in a way that cannot
-  work: an allowlist without an active rule, rules the card does not unlock, a quantity rule that does nothing in that
-  mode, rule card settings without a rule card, a minimum amount on a port that never takes anything out.
-- **Failed checks:** how often ports could not deliver in the last 5 seconds, by cause.
-
-The server only measures a network while someone holds the analyzer and looks at it, so it costs nothing otherwise. You
-only see networks at pipes where you may build. Values are measured, not promised: they show the last 5 seconds.
-
-**Network warnings:** sneak + right-click a pipe with the analyzer to watch its network (again to stop). The owner of the
-pipe then gets a chat message when a pipe of that network stays full (95 % or more) for a minute, a port is quarantined,
-or the network is larger than the server allows; at most one message per network every 10 minutes. Only watched
-networks are measured for this. Servers can change who is told and the times (`networkWarnings`,
-`networkWarningSeconds`, `networkWarningCooldown`).
+This topic has its own page: [Network Analyzer](Network-Analyzer).
 
 ## Copy and paste
 
@@ -279,24 +249,7 @@ signal; CC: Tweaked reads it as `blocked`.
 
 ## Cargo Loader (new in 1.5.0)
 
-The **Cargo Loader** lets pipes fill and empty a vehicle: a chest minecart, a hopper minecart or a chest boat.
-
-*Recipe: see JEI, REI or EMI.* ([Cargo Loader](Recipes))
-
-- **Minecarts:** put the loader under the rail. The cart must stand on the rail directly above it.
-- **Chest boats:** put the loader under water. The boat must float in the water block directly above it.
-- Connect pipes to any side except the top. The loader behaves like a chest: an **Insert** port fills the vehicle,
-  an **Extract** port empties it. Filters, quantity rules and priorities work as usual.
-- Without a vehicle the loader is empty and takes nothing. It stores nothing itself, so breaking it loses nothing.
-- A comparator next to the loader reads how full the vehicle is (0 without a vehicle).
-
-> [!TIP] Hold the cart while it is loaded
-> Put a powered rail on the loader: without power it holds the cart. When the comparator reaches 15 (every slot full),
-> a little redstone can power the rail and send the cart on its way.
-
-The loader looks for a vehicle every 2 ticks, and only in the one block above it. A cart that just rolls over it gets
-little or nothing. It never loads chunks. On NeoForge it also works with vehicles of other mods that offer their items
-to automation; on Fabric with vehicles that use the vanilla container.
+This topic has its own page: [Cargo Loader](Cargo-Loader).
 
 ## Other players
 
